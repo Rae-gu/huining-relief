@@ -1,6 +1,6 @@
 # 会宁震援 · 会宁 5.8 级地震救援动态
 
-**[打开救援动态](https://rae-gu.github.io/huining-relief/)**　·　[需求与物资](https://rae-gu.github.io/huining-relief/#needs)　·　[物资进展](https://rae-gu.github.io/huining-relief/#material)　·　[捐款与拨付](https://rae-gu.github.io/huining-relief/#money)　·　[数据来源](https://rae-gu.github.io/huining-relief/#sources)
+**[打开救援动态](https://rae-gu.github.io/huining-relief/)**　·　[需求与物资](https://rae-gu.github.io/huining-relief/#needs)　·　[物资进展](https://rae-gu.github.io/huining-relief/#material)　·　[捐款与捐物](https://rae-gu.github.io/huining-relief/#money)　·　[机构流向](https://rae-gu.github.io/huining-relief/#paths)　·　[数据来源](https://rae-gu.github.io/huining-relief/#sources)
 
 2026 年 12 月 14 日 5 时 13 分，甘肃省白银市会宁县发生 5.8 级地震。本项目整理甘肃会宁、宁夏西吉等地的救援、安置与社会支援信息。[应急管理部通报](https://www.mem.gov.cn/xw/yjyw/202612/t20261214_742516.shtml)
 
@@ -12,9 +12,17 @@
 
 需求公告反映发布当时的情况。同类物资出现在相关地区的报道中，不能证明某项需求已经满足。请通过原发布机构确认最新需求及接收安排。
 
+## 怎样读图
+
+[首页](https://rae-gu.github.io/huining-relief/)可以切换机构和地区。机构图显示一笔款物涉及的支援方、接收或协作方和公开去向。实线表示已披露的行动，虚线表示计划或用途。选择一笔款物可查看该笔的原文。只披露接收机构时，流向在这里结束。
+
+地区图把同一起点和受援地区之间的同类记录合并画线。物资按发运地或调拨地标注，捐款按机构名称或报道注明的地区归类。两张图可能收录同一笔款物，图中的条数不能相加。
+
+[需求与物资](https://rae-gu.github.io/huining-relief/#needs)先按品类和受援地区查找支援，再点选公告查看具体品名。多种物资只有整批数量时，保留整批口径。供电抢修设备列作服务保障，不计入捐物明细。
+
 ## 收录和更新
 
-信息来自政府部门、公益机构、高校及新闻媒体。列表按相关资料的最新发布日期归类，事件时间和统计截止时间以条目所引原文为准，均使用北京时间。
+信息来自政府部门、公益机构、高校、企业及新闻媒体。列表按相关资料的最新发布日期归类，事件时间和统计截止时间以条目所引原文为准，均使用北京时间。
 
 采集和整理在本地进行，计划每 4 小时检查一次。核对来源、合并重复消息后，有新增或订正才更新页面。设备离线、网站访问受限和信息发布延迟都可能影响收录。这里仅覆盖已找到的公开资料。
 
