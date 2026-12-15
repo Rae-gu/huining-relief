@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会宁地震救援动态 · 甘肃与宁夏</title>
+<meta name="description" content="按日期查阅甘肃会宁、宁夏西吉等地的救援动态、需求公告、物资进展与捐款拨付。每条信息附公开出处。">
+<meta name="theme-color" content="#fafaf6"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath fill='%23056660' d='M1 36 16 9l6 10 4-6 17 23H32L22 26l-6-7-8 17Z'/%3E%3Ccircle cx='33' cy='8' r='5' fill='%23dc7048'/%3E%3C/svg%3E">
+<style>
+:root{--paper:#fafaf6;--white:#fff;--ink:#192b2e;--mid:#455c5e;--light:#5d7070;--teal:#076961;--faint:#e5f0eb;--rule:#d6dfd9;--rust:#a84a24;--rail:216px;--num:"Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--paper);margin:0;font:16px/1.65 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit;background:none;min-width:0;border:0;padding:0}
+a,button,select{cursor:pointer;touch-action:manipulation}
+a{color:inherit;text-decoration:none}
+button:hover,a:hover{color:var(--teal)}
+:focus-visible{outline:3px solid #148779;outline-offset:3px;border-radius:3px}
+::selection{background:#cce6de}
+svg{display:block}svg.i{width:19px;height:19px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}
+aside{position:fixed;inset:0 auto 0 0;width:var(--rail);border-right:1px solid var(--rule);padding:0 15px 16px;display:flex;flex-direction:column;overflow:auto;background:#fefefb;z-index:10}
+.brand{display:flex;align-items:center;gap:10px;margin:33px 10px 28px;font-size:21px;letter-spacing:.06em;font-weight:790;line-height:1.24}
+.brand small{font:650 9.5px var(--num);display:block;letter-spacing:.19em;color:var(--teal);margin-top:5px}
+nav{display:flex;flex-direction:column;gap:4px}
+.divider{font-size:12px;letter-spacing:.09em;color:var(--light);margin:16px 13px 6px}
+nav a,.navend{display:flex;gap:13px;align-items:center;border-radius:8px;padding:10px 14px;font-size:15px;color:var(--mid);font-weight:530;min-height:44px}
+nav a:hover,.navend:hover{background:#f0f4ef}
+nav a[aria-current=page]{color:var(--teal);background:var(--faint);font-weight:670}
+nav small{margin-left:auto;font:500 13px var(--num);opacity:.84}
+nav .split{border-top:1px solid var(--rule);margin:15px 12px 11px}
+.bottom{margin-top:auto;padding-top:38px}
+.bottom p{margin:12px 14px 0;border-top:1px solid var(--rule);padding-top:18px;font-size:12px;line-height:1.9;color:var(--light)}
+main{margin-left:var(--rail);padding:0 clamp(32px,5vw,98px)}
+.wrap{max-width:1190px;margin:auto}
+.top,.tools,.meta,.pairs,.pill,.more,.switch,.day,.tag,.links,.tabs,.brandline,.lead,footer{display:flex;align-items:center}
+.top{min-height:81px;border-bottom:1px solid var(--rule);justify-content:space-between;gap:16px}
+.brandline{gap:10px;font-size:13px;color:var(--light);letter-spacing:.03em}
+.brandline strong{font-weight:600;color:var(--ink)}
+.brandline .i{width:15px;color:#899996}
+.search{border:1px solid #cfdad5;display:flex;gap:9px;background:#fffefa;align-items:center;padding:0 12px;height:40px;border-radius:9px;color:var(--light);width:min(350px,44%)}
+.search input{width:100%;outline:none;font-size:14px;color:var(--ink)}
+.search:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px var(--faint)}
+.search kbd{font:12px var(--num);border:1px solid var(--rule);padding:1px 6px;border-radius:4px}
+#hero{position:relative;isolation:isolate;overflow:hidden;padding:48px 0 39px;border-bottom:1px solid var(--rule)}
+.landscape{position:absolute;bottom:0;right:0;height:100%;width:55%;z-index:-1;pointer-events:none}
+.kicker{display:flex;gap:12px;align-items:center;color:var(--teal);font:640 13px var(--num);letter-spacing:.14em}
+.kicker:before{content:"";width:28px;height:2px;background:currentColor}
+h1{font-size:clamp(35px,3.94vw,63px);line-height:1.24;letter-spacing:-.04em;font-weight:820;margin:16px 0}
+h1 span,.count b{color:var(--teal)}
+.lead{font-size:15px;line-height:1.85;color:var(--mid);max-width:66%;gap:8px;flex-wrap:wrap}
+.lead a{color:var(--teal);font-weight:590;display:inline-flex;align-items:center;gap:3px}
+.lead a .i{width:15px}
+.meta{margin-top:23px;gap:9px;color:var(--mid);font-size:13px;flex-wrap:wrap}
+.dot{width:7px;height:7px;border-radius:50%;background:#d16b43}
+.tools{justify-content:space-between;gap:12px;flex-wrap:wrap;margin:24px 0 0}
+.tools h2{font-size:23px;letter-spacing:-.015em;display:flex;align-items:baseline;gap:9px}
+.tools h2 span{font:520 14px var(--num);color:var(--light)}
+.pairs{gap:10px;flex-wrap:wrap}
+.pill{font-size:14px;justify-content:center;gap:7px;background:#fffefa;border-radius:8px;padding:8px 13px;border:1px solid #ccd9d2;font-weight:550;white-space:nowrap}
+.pill select{appearance:none;position:absolute;inset:0;width:100%;opacity:0}
+label.pill{position:relative}
+label.pill:focus-within,.pill:hover{border-color:var(--teal);color:var(--teal)}
+.pill .i{width:16px;height:16px}
+.pill.primary{background:var(--teal);color:white;border-color:var(--teal)}
+.pill.primary:hover{background:#004f49}
+.tabs{gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.tabs button{font-size:14px;white-space:nowrap;padding:5px 12px;border-radius:6px;color:var(--mid)}
+.tabs button[aria-pressed=true]{background:var(--faint);color:var(--teal);font-weight:660}
+.note{color:var(--mid);font-size:14px;line-height:1.9;margin:15px 0 5px}
+.view{max-width:100%}
+.day{gap:12px;color:var(--teal);margin-top:24px;font-size:14px;letter-spacing:.02em}
+.day:after{content:"";flex:1;height:1px;background:var(--rule)}
+.day small{font-size:12px;color:var(--light);font-weight:450}
+article,.ref{position:relative;display:grid;grid-template-columns:116px 1fr 34px;column-gap:20px;padding:25px 0 24px;border-bottom:1px solid var(--rule);align-items:start}
+article:last-child,.ref:last-child{border-bottom:none}
+article h3,.ref h3{font-size:20px;line-height:1.55;letter-spacing:-.015em;font-weight:690}
+article h3 a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+article p{font-size:15.5px;color:var(--mid);line-height:1.9;margin:7px 0 12px;max-width:51em}
+.tag{font-size:13px;line-height:1.5;font-weight:640;white-space:nowrap;color:var(--teal);gap:7px}
+.tag .i{width:16px;height:16px}
+.kind{padding-top:6px}
+.kind small{display:block;font-size:12px;color:var(--light);margin:7px 0 0 23px}
+.money{color:#925326}.help{color:#3f608a}.stay{color:#635480}.public{color:#776132}
+.links{font-size:13px;gap:8px 17px;flex-wrap:wrap;color:var(--light)}
+.external,.jump{display:inline-flex;gap:4px;align-items:center;word-break:break-word}
+.external .i,.jump .i{width:14px;height:14px}
+.external:hover,.jump:hover{text-decoration:underline;text-underline-offset:4px}
+.book{width:34px;height:34px;color:#788c89;display:grid;place-items:center;border-radius:50%}
+.book:hover,.book[aria-pressed=true]{background:var(--faint);color:var(--teal)}
+.book[aria-pressed=true] svg{fill:currentColor}
+.book .i{width:18px}
+details{margin-bottom:11px}
+summary{cursor:pointer;font-size:13px;display:inline-flex;color:var(--teal);font-weight:580;gap:7px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary .i{width:14px}
+details[open] summary svg{transform:rotate(180deg)}
+.steps{margin:11px 0 16px 4px;padding:0 0 0 17px;list-style:none;border-left:1px solid #91b5aa}
+.steps li{position:relative;font-size:14px;color:var(--mid);margin:10px 0}
+.steps li:before{content:"";width:7px;height:7px;border-radius:50%;position:absolute;left:-21.5px;top:8px;background:var(--teal);box-shadow:0 0 0 4px var(--paper)}
+.steps b{margin-right:9px;color:var(--teal)}.steps a{font-size:12px;margin-left:9px}
+.more{gap:16px;justify-content:center;padding:28px 0;font-size:14px;color:var(--light)}
+.jump{color:var(--teal);font-weight:600;font-size:14px}
+footer{margin:36px 0 0;padding:23px 0 35px;justify-content:space-between;border-top:1px solid var(--rule);font-size:13px;color:var(--light);gap:15px;flex-wrap:wrap}
+.mobile,.topnav{display:none}
+#shead{padding:44px 0 6px}
+#shead h1{font-size:clamp(37px,4.1vw,65px);line-height:1.28}
+#shead .lead{margin-top:20px;max-width:100%;justify-content:space-between}
+.braid{display:grid;grid-template-columns:minmax(0,1fr) 25%;align-items:stretch;position:relative;margin:30px 0 25px}
+.braid>svg{width:100%;height:224px;align-self:center}
+.sample{display:flex;justify-content:center;flex-direction:column;gap:9px;padding-left:15px;font-size:13px;color:var(--light);position:relative}
+.sample strong{font-size:17px;color:var(--ink);line-height:1.55}
+.sample>a:first-of-type{color:var(--teal);letter-spacing:.05em;font-size:13px}
+.sample .switch{gap:10px;margin-top:5px}
+.switch button{border:1px solid var(--rule);width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+.switch .i{width:14px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--rule)}
+.metrics button{text-align:left;padding:15px 8px 17px 19px;border-left:1px solid var(--rule);font-size:14px;color:var(--mid)}
+.metrics button:first-child{border-left:none;padding-left:0}
+.metrics strong{font:700 34px var(--num);letter-spacing:-.03em;color:var(--ink);margin-right:6px}
+.metrics button[aria-pressed=true] strong,.metrics button:hover strong{color:var(--teal)}
+.metrics button[aria-pressed=true]{box-shadow:inset 0 -3px var(--teal)}
+.metrics span{display:block}.metrics em{color:var(--teal);font:600 11px var(--num);margin-right:8px;letter-spacing:.08em}
+.ref{grid-template-columns:106px 1fr auto;align-items:center}
+.ref h3{font-size:17px}.ref span{font-size:13px;color:var(--light)}
+.ref .external{display:inline-flex;margin:3px 0 2px}
+#empty{padding:72px 0;text-align:center;color:var(--light)}
+#empty a{display:block;margin:14px auto;color:var(--teal)}
+.notice{padding:9px 16px;background:var(--ink);color:white;position:fixed;bottom:28px;left:50%;transform:translateX(-50%);border-radius:7px;font-size:14px;z-index:12}
+@media(min-width:1500px){:root{--rail:235px}article{grid-template-columns:135px 1fr 36px;padding:30px 0}article p{font-size:16px}article h3{font-size:22px}}
+@media(max-width:1120px){:root{--rail:188px}main{padding:0 32px}aside{padding-inline:9px}.brand{font-size:19px}.kind small{margin-left:0}article,.ref{grid-template-columns:94px 1fr 32px;gap:13px}.ref{grid-template-columns:90px 1fr auto}.landscape{width:49%}.braid{grid-template-columns:minmax(0,1fr) 32%}}
+@media(max-width:890px){
+aside{display:none}main{margin:0;padding:0 clamp(18px,4.5vw,36px)}.mobile{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}.brand{font-size:18px;margin:0;gap:7px}.brand small{display:none}.brand svg{width:32px}.top{min-height:0;display:block;border:0}.brandline{display:none}.search{width:100%;height:44px}.search input{font-size:16px}.search kbd{display:none}.topnav{display:flex;overflow:auto;scrollbar-width:none;gap:23px;position:sticky;top:0;z-index:9;background:var(--paper);border-bottom:1px solid var(--rule);padding-top:3px}.topnav a{flex:none;padding:12px 0 10px;font-size:14px;color:var(--mid);font-weight:580;border-bottom:2px solid transparent}.topnav [aria-current=page]{border-color:var(--teal);color:var(--teal)}.mobile .jump{font-size:13px}
+#hero{padding:29px 0}.landscape{width:50%}.meta{margin-top:15px}.tools h2{font-size:20px}#shead{padding-top:26px}}
+@media(max-width:650px){
+#hero{padding:27px 0 20px}.landscape{width:60%;height:87px;opacity:.86}.lead{max-width:100%;font-size:14px;line-height:1.7}.meta{font-size:12px;gap:6px;margin-top:23px;max-width:56%}.kicker{font-size:11px;gap:8px}.kicker:before{width:20px}h1{font-size:clamp(28px,7.8vw,40px);margin:11px 0 9px;letter-spacing:-.035em}
+.tools{margin-top:19px;gap:9px}.tools h2{font-size:19px;gap:5px}.tools h2 span{font-size:12px}.pairs{gap:6px}.pill{padding:7px 9px;font-size:13px;gap:4px}.tabs{padding:10px 0 0}.tabs button{padding:5px 9px;font-size:13px}
+.day{margin-top:18px;font-size:13px}article,.ref{display:block;padding:19px 0}.kind{padding:0;display:flex;align-items:center;gap:10px;margin-bottom:9px}.kind small{margin:0}.tag{font-size:12px;gap:6px}.tag .i{width:15px}.book{position:absolute;top:11px;right:-5px}
+article h3{font-size:18px;line-height:1.52;text-wrap:balance}article p{font-size:15px;line-height:1.78;margin:7px 0 11px}.links{gap:8px 14px;font-size:12.5px}.links .external{max-width:100%}.ref .jump{margin-top:10px}.ref h3{font-size:16px}.ref span{font-size:12px}.ref>span{display:block;margin-bottom:5px}
+#shead h1{font-size:clamp(29px,8.3vw,42px)}#shead .lead{gap:15px}.braid{grid-template-columns:minmax(0,1fr) 51%;margin:18px 0}.braid>svg{height:186px}.sample{padding-left:8px;gap:5px}.sample strong{font-size:15px}.sample .switch{gap:7px}.tabs{scrollbar-width:thin}.landscape{mask-image:linear-gradient(90deg,transparent,#000 32%)}.sample .external{font-size:12px}.metrics{grid-template-columns:repeat(2,1fr)}.metrics button{padding:10px 0 10px 14px;font-size:13px}.metrics button:nth-child(3){padding-left:0;border-left:0}.metrics button:nth-child(n+3){border-top:1px solid var(--rule)}.metrics strong{font-size:27px}.metrics span{display:inline;margin-right:8px}.metrics em{display:none}.notice{white-space:nowrap}.more{flex-wrap:wrap}footer{font-size:12px}
+}
+@media(max-width:380px){.mobile .jump{font-size:12px}main{padding:0 15px}.meta{max-width:65%}.landscape{width:50%;height:68px}.metrics strong{font-size:23px}.tools h2{font-size:17px}.tools h2 span{font-size:11px}.pill{font-size:12px}.ref h3{font-size:15px}}
+@media(prefers-reduced-motion:no-preference){a,button{transition:color .15s,background .15s}.sample strong{animation:rise .25s ease-out}.thread{animation:flow 4s linear infinite}@keyframes flow{to{stroke-dashoffset:-910}}@keyframes rise{from{opacity:.4;transform:translateY(3px)}}}
+
+#hero{padding:34px 0 29px}
+#hero h1{font-size:clamp(31px,3.55vw,59px)}
+#hero h1 span{margin-left:.22em}
+#intro{max-width:57%;font-size:15px;display:block;line-height:1.9;text-wrap:pretty}
+#stamp{margin-top:13px;font-size:12px}
+#stamp a{color:var(--teal)}
+#overview{display:grid;grid-template-columns:24% 26% 50%;align-items:center;padding:21px 0;border-bottom:1px solid var(--rule)}
+.stat{display:block;color:var(--ink);font-size:14px;font-weight:600;line-height:1.5}
+.stat:nth-child(2){border-inline:1px solid var(--rule);padding-left:12%}
+.stat strong{display:block;font:690 40px/1.26 var(--num);color:var(--teal);letter-spacing:-.03em}
+.stat strong span{font:500 14px system-ui;margin-left:6px;color:var(--ink)}
+.stat small,.state small{color:var(--light);font-size:12px;display:flex;align-items:center;gap:4px;font-weight:450}
+.stat .i,.state .i{width:13px;height:13px}
+.state{padding-left:6%;font-size:14px}
+.state>a{display:grid;grid-template-columns:5em 1fr auto;align-items:center;gap:5px;padding:10px 0}
+.state>a:first-child{border-bottom:1px solid var(--rule)}
+.state b{font-weight:620}.state span{color:var(--mid)}
+.stat:hover small,.state a:hover small{color:var(--teal);text-decoration:underline}
+@media(max-width:1210px){.state>a{grid-template-columns:5em 1fr;gap:0;padding:6px 0}.state small{grid-column:2}.stat strong{font-size:35px}}
+@media(max-width:990px){.stat{font-size:13px}.stat:nth-child(2){padding-left:8%}.state{font-size:13px}#intro{max-width:64%}}
+@media(max-width:710px){#overview{grid-template-columns:1fr 1fr;row-gap:12px;padding:16px 0 10px}.stat:nth-child(2){border-right:0}.state{grid-column:1/-1;padding:0}.state>a{grid-template-columns:4.7em 1fr auto;gap:2px}.state small{grid-column:3;font-size:11px}.stat strong{font-size:30px}.stat small{font-size:11px}#hero h1{font-size:clamp(23px,6.6vw,35px);margin:13px 0}#hero{padding:22px 0 18px}#intro{max-width:100%;font-size:14px;line-height:1.84}#stamp{max-width:60%;gap:5px 7px;line-height:1.6;margin-top:12px;font-size:11px}.landscape{width:50%;height:72px}.kicker{letter-spacing:.09em}}
+@media(max-width:390px){.state{font-size:12px}.state small{font-size:10px}.state>a{grid-template-columns:4.4em 1fr auto}.stat{font-size:12px}#hero h1{font-size:6.5vw}.stat small{font-size:10.5px}}
+@media(max-width:359px){.state>a{grid-template-columns:5em 1fr}.state small{grid-column:2}}
+</style>
+</head>
+<body>
+<aside><a class="brand" href="#focus"></a><nav aria-label="栏目" id="desktop"></nav>
+<div class="bottom"><a class="navend" href="https://github.com/Rae-gu/huining-relief" target="_blank" rel="noopener noreferrer" id="repo">GitHub</a><p>独立整理公开信息<br>本站不接收捐款或物资</p></div></aside>
+<main id="start"><div class="wrap">
+<div class="mobile"><a class="brand" href="#focus"></a><a class="jump" href="#sources">数据来源 ↗</a></div>
+<div class="top"><div class="brandline"></div><label class="search"><span id="glass"></span><input type="search" aria-label="搜索动态、机构或来源" placeholder="搜索机构、地点、物资…" id="q" autocomplete="off"><kbd>/</kbd></label></div>
+<div class="topnav" aria-label="移动端栏目" role="navigation" id="mobile"></div>
+<div id="hero">
+<div class="kicker">甘肃白银 &nbsp;·&nbsp; 2026.12.14 &nbsp;05:13</div>
+<h1>会宁 5.8 级地震<span>救援动态</span></h1>
+<p class="lead" id="intro"></p>
+<div class="meta" id="stamp"></div>
+<svg class="landscape" style="overflow:hidden" viewBox="0 0 610 260" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" id="ridge"></svg>
+</div>
+<section id="overview" aria-label="灾情与安置"></section>
+<section id="shead" hidden><div class="kicker">数据来源</div><h1>每一条救援动态，<br><span>都可以回到原文。</span></h1><div class="lead" id="sintro"></div>
+<div class="braid"><svg id="flow" viewBox="0 0 800 240" preserveAspectRatio="none" aria-hidden="true"></svg><div class="sample" id="example"></div></div><div class="metrics" id="metrics"></div></section>
+<section class="view" aria-labelledby="heading"><div class="tools"><h2 id="heading" aria-live="polite"></h2><div class="pairs" id="filters"></div></div>
+<div id="sub"></div><div id="items"></div>
+<div id="empty" hidden><p></p><a href="#all" id="clear">查看全部动态 →</a></div>
+<div class="more" id="more"></div>
+</section>
+<footer><span>据公开资料整理 · 时间均为北京时间 · 本站不接收款物</span><a class="jump" href="#sources">数据来源 ↗</a><button type="button" class="jump" id="up">回到顶部 ↑</button></footer>
+</div></main><div role="status" class="notice" id="notice" hidden></div>
+<noscript>请启用 JavaScript 查看会宁地震救援动态和来源目录。</noscript>
+<script id="public-data" type="application/json">{"overview":{"lead":"12 月 14 日，甘肃省白银市会宁县发生 5.8 级地震，震源深度 10 千米。甘肃、宁夏两地开展伤员救治、群众安置和救灾物资发放工作。","refs":[17,26,15],"totals":[["甘肃、宁夏遇难人数","62","截至 14 日 17:20",26],["甘肃已安置群众","7,525","14 日晚发布会",14]],"regions":[["甘肃会宁","60 人遇难，142 人受伤","截至 14 日 18 时",12],["宁夏","2 人遇难，6 人受伤","14 日 21:10 报道",25]]},"items":[{"id":"amity","c":"物资进展","f":1,"h":"1,080 床电热毯送抵会宁太平店镇","b":"爱德基金会还向会宁县送达了 1,000 件棉大衣、300 件儿童棉衣，以及棉被、被褥等床上用品。","s":[0],"p":[[0,"已抵达","1,080 床电热毯运抵太平店镇"]],"d":"2026-12-15"},{"id":"welfare","c":"捐款拨付","f":1,"h":"中国社会福利基金会向会宁、西吉拨付 301 万元","b":"12 月 15 日上午，会宁县慈善总会获拨 291 万元，西吉县慈善总会获拨 10 万元，用于过渡安置、生活救助及遇难者家属抚慰。","s":[1],"p":[],"d":"2026-12-15"},{"id":"shelter","c":"安置保障","f":1,"h":"柳家岔村 243 人集中安置，西吉县协调 4 家酒店","b":"据央视 15 日报道，会宁柳家岔村另有 6 人投亲靠友。宁夏西吉县协调了 280 张酒店床位，截至 15 日凌晨 1 时 30 分，已有 209 人入住。","s":[2],"p":[],"d":"2026-12-15"},{"id":"coats","c":"物资进展","f":1,"h":"中国乡村发展基金会的 450 件棉大衣抵达受灾乡镇","b":"基金会 14 日上午启动救援。当天下午 5 时，棉大衣运抵会宁受灾乡镇。","s":[3,4],"p":[[4,"已发出","12 月 14 日，基金会起运 450 件棉大衣"],[3,"已抵达","14 日 17 时运抵会宁受灾乡镇"]],"d":"2026-12-15"},{"id":"teams","c":"救援服务","f":1,"h":"4 支救援队在震区搭起 26 顶帐篷、安置 116 张床铺","b":"截至 15 日 8 时，4 支队伍共 94 人，已搬运分发 2,260 余件物资，并协助清理道路、保障临时供电供暖。","s":[5],"p":[],"d":"2026-12-15"},{"id":"houses","c":"安置保障","f":1,"h":"平头川镇启动板房建设，计划覆盖 9 个村","b":"中国安能计划在 24 个点位搭建 810 间活动板房。15 日，部分点位正在平整场地和吊装板房，老君坡镇谢家岔村也在施工。","s":[6],"p":[],"d":"2026-12-15"},{"id":"boxes","c":"物资进展","f":1,"h":"壹基金救灾温暖箱送达会宁","b":"东润公益基金会和广州市易娱公益基金会支持的温暖箱于 14 日晚送到灾区。壹基金与联合救灾伙伴当天在甘肃、宁夏启动响应。","s":[7,8],"p":[[7,"已抵达","12 月 14 日晚，救灾温暖箱送达会宁"]],"d":"2026-12-15"},{"id":"meals","c":"安置保障","f":1,"h":"会宁 9 处安置点分别安排了做饭小分队","b":"甘肃商务部门另设牛肉面供应点。15 日报道显示，2 辆运送生活必需品的保供车已到老君坡镇，另有 5 辆在途。","s":[9],"p":[],"d":"2026-12-15"},{"id":"private","c":"捐款拨付","f":1,"h":"中国光彩会公布 249 家民营企业及基金会支援情况","b":"据中国光彩会不完全统计，截至 15 日 17 时，参与者捐赠现金 1,576.96 万元。标明价值的御寒、食品等物资折合近 2,000 万元。原文附捐款和捐物两张表。","s":[10],"p":[],"d":"2026-12-15"},{"id":"charities","c":"捐款拨付","f":1,"h":"基金会救灾协调会发布首期会宁地震专刊","b":"专刊整理了 12 月 14 日至 15 日 14 时 45 分公开的 22 笔单笔 50 万元及以上资金捐赠，合计约 5,685.61 万元人民币，含港币折算，不含实物。","s":[11],"p":[],"d":"2026-12-15"},{"id":"need-gs","c":"需求公告","f":0,"h":"甘肃省红十字会公告列出棉被、棉衣和取暖物资","b":"12 月 14 日的倡议提出，捐赠物资前请先与接收方对接。省慈善联合总会也提示捐赠人事先核对当地需求。","s":[23],"p":[],"d":"2026-12-15"},{"id":"damage","c":"灾情通报","f":0,"h":"甘肃、宁夏分别通报人员伤亡情况","b":"截至 14 日 18 时，甘肃会宁 60 人遇难，142 人受伤入院。新华社 14 日晚报道，宁夏 2 人遇难、6 人受伤。","s":[12,25,26],"p":[],"d":"2026-12-15"},{"id":"liujia","c":"安置保障","f":0,"h":"柳家岔村安置点发放棉被和御寒用品","b":"14 日晚，村内两处安置点已安置 180 人。记者在现场看到帐篷里配备取暖炉和燃煤。15 日，村里继续分发救灾物资。","s":[28,29,30],"p":[],"d":"2026-12-15"},{"id":"hotels","c":"安置保障","f":0,"h":"宁夏西吉震湖乡部分居民转移到县城宾馆","b":"东岔村、红庄村等村庄组织部分群众前往县城住宿。红庄村还搭起了安置帐篷，宁夏移动工作人员协助搭建。","s":[25,31,32],"p":[],"d":"2026-12-15"},{"id":"electric","c":"安置保障","f":0,"h":"会宁震区 6,300 余户受影响用户恢复供电","b":"截至 14 日 22 时 15 分，受影响的 4 条配网线路、147 台配电变压器及相关用户全部恢复供电。","s":[33],"p":[],"d":"2026-12-15"},{"id":"sites","c":"安置保障","f":0,"h":"老君坡镇设立 13 处安置点","b":"据央广网 15 日采访，5 个受灾较重的村共有 10 处安置点，镇上另设 3 处。","s":[30],"p":[],"d":"2026-12-15"},{"id":"cash","c":"捐款拨付","f":0,"h":"中国社会福利基金会首日收到善款 401.85 万元","b":"截至 15 日 11 时，共 70,072 人次捐赠 4,018,469.63 元。其中包括阳光电源公益基金会捐赠的 100 万元，计划用于会宁县灾后重建。","s":[1,11,10],"p":[],"d":"2026-12-15"},{"id":"women","c":"捐款拨付","f":0,"h":"中国儿基会、中国妇基会联合募集善款 109 万元","b":"截至 15 日 8 时，两家基金会还募集到价值 666.5 万余元的物资。14 日，两家机构已拨付 40 万元用于采购物资和慰问帮扶。","s":[34],"p":[],"d":"2026-12-15"},{"id":"region","c":"公共资金","f":0,"h":"甘肃、宁夏分别预拨 2,000 万元救灾资金","b":"两地财政部门 14 日分别预拨资金，用于抗震救灾和应急保障。","s":[37,31],"p":[],"d":"2026-12-15"},{"id":"workers","c":"公共资金","f":0,"h":"全国总工会向甘肃、宁夏下拨 350 万元","b":"15 日，全国总工会下拨工会救灾资金，支持两地抗震救灾和受灾职工帮扶。","s":[38],"p":[],"d":"2026-12-15"},{"id":"kit","c":"物资进展","f":0,"h":"阿里巴巴公益与公益宝贝商家支持的应急箱启运","b":"阿里巴巴公益联合中国乡村发展基金会发运人道救援应急箱，内含薄毛毯、创可贴、消毒凝胶和卫生巾等用品。","s":[39,18],"p":[[18,"筹备中","14 日公布西安发运计划"],[39,"已发出","15 日报道，应急箱已启运"]],"d":"2026-12-15"},{"id":"cfpa","c":"物资进展","f":0,"h":"中国乡村发展基金会起运 1,000 个人道救援应急箱","b":"截至 14 日 18 时，基金会还发出了 3,000 床棉被和 180 台取暖炉。","s":[4,3],"p":[[4,"已发出","14 日 18 时前，应急箱、棉被和取暖炉起运"]],"d":"2026-12-15"},{"id":"pre","c":"物资进展","f":0,"h":"爱德基金会首批 60 间板房从西宁启运","b":"截至 15 日发稿时，后续 120 间板房正在装车。","s":[0],"p":[[0,"已发出","首批 60 间板房已从西宁发车"]],"d":"2026-12-15"},{"id":"rice","c":"物资进展","f":0,"h":"苏州弘化社慈善基金会的米面油运抵灾区","b":"价值 20 万元的粮油于 15 日中午抵达。截至当天发稿时，基金会已募集 358,476.31 元。","s":[42],"p":[[42,"已抵达","15 日中午，米面油抵达灾区"]],"d":"2026-12-15"},{"id":"dream","c":"物资进展","f":0,"h":"北京缘梦公益基金会移交 330 件棉大衣","b":"据基金会救灾协调会专刊，14 日 22 时，基金会将棉大衣移交给会宁县慈善会。","s":[11],"p":[[11,"已移交","14 日 22 时，会宁县慈善会接收"]],"d":"2026-12-15"},{"id":"funds","c":"捐款拨付","f":0,"h":"中国华能通过白银市红十字会捐赠 2,000 万元","b":"这笔捐款用于抢险救灾、群众安置及灾后重建。中国华能还发出了棉帐篷、被服、食品和饮用水。","s":[43,44,11],"p":[],"d":"2026-12-15"},{"id":"maotai","c":"捐款拨付","f":0,"h":"贵州茅台捐赠 1,000 万元","b":"据大河财立方和基金会救灾协调会消息，捐赠通过甘肃省慈善联合总会支持会宁救灾。","s":[44,11],"p":[],"d":"2026-12-15"},{"id":"hanhong","c":"捐款拨付","f":0,"h":"韩红爱心慈善基金会捐赠 500 万元","b":"捐款通过甘肃省慈善联合总会支持灾区，另计划提供价值 200 万元的御寒用品和食品。","s":[11,44,45],"p":[],"d":"2026-12-15"},{"id":"charity","c":"捐款拨付","f":0,"h":"中华慈善总会捐赠 500 万元","b":"据基金会救灾协调会专刊，资金用于会宁受灾群众救助、安置和灾后重建。","s":[11],"p":[],"d":"2026-12-15"},{"id":"science","c":"捐款拨付","f":0,"h":"中国科技发展基金会决定捐赠 100 万元","b":"支持甘肃、宁夏两地科协采购救灾物资，开展应急科普。","s":[46,11],"p":[],"d":"2026-12-15"},{"id":"guangcai","c":"捐款拨付","f":0,"h":"中国光彩会社会责任委员会先期捐赠 100 万元","b":"这笔善款用于紧急救援。甘肃省光彩事业促进会理事企业另集体捐赠 100 万元。","s":[10,47,11],"p":[],"d":"2026-12-15"},{"id":"yiyu","c":"捐款拨付","f":0,"h":"广州市易娱公益基金会捐赠 50 万元","b":"据基金会救灾协调会专刊，捐款通过北京新阳光慈善基金会支持灾区取暖。","s":[11],"p":[],"d":"2026-12-15"},{"id":"dreamgame","c":"捐款拨付","f":0,"h":"大梦龙途计划捐赠 100 万元","b":"中国红十字基金会简报称，拟捐资金将用于救援、安置和重建。","s":[48,11],"p":[],"d":"2026-12-15"},{"id":"jing","c":"捐款拨付","f":0,"h":"劲牌公司捐款 100 万元","b":"中国光彩会公布的民企捐款明细及基金会救灾协调会专刊均列出这笔款项。","s":[10,11],"p":[],"d":"2026-12-15"},{"id":"food","c":"捐款拨付","f":0,"h":"肥姨妈螺蛳粉捐款 50 万元","b":"基金会救灾协调会在首期专刊中披露了这笔会宁地震捐款。","s":[11],"p":[],"d":"2026-12-15"},{"id":"weihua","c":"捐款拨付","f":0,"h":"卫华集团通过河南省慈善联合总会捐赠 100 万元","b":"用于灾区紧急救援和受灾群众安置。建龙微纳另向白银市红十字会捐赠 50 万元。","s":[44,10,11],"p":[],"d":"2026-12-15"},{"id":"swhy","c":"捐款拨付","f":0,"h":"申万宏源集团和申万宏源证券捐赠 200 万元","b":"据基金会救灾协调会专刊，两家公司共同支援会宁灾区。","s":[11],"p":[],"d":"2026-12-15"},{"id":"banks","c":"捐款拨付","f":0,"h":"甘肃银行、兰州银行分别捐款 100 万元","b":"甘肃银行另捐赠价值 10 万元的物资。兰州银行的捐款通过会宁县红十字会支援灾区。","s":[11,10],"p":[],"d":"2026-12-15"},{"id":"union","c":"捐款拨付","f":0,"h":"甘肃省总工会安排 200 万元专项救灾资金","b":"基金会救灾协调会首期专刊列出甘肃省总工会的救灾支持。","s":[11],"p":[],"d":"2026-12-15"},{"id":"public","c":"捐款拨付","f":0,"h":"多位文体界人士通过公益机构支持灾区","b":"据专刊，邓紫棋通过中国乡村发展基金会捐赠 100 万港元，成毅、郑钦文分别通过该会捐赠 50 万元人民币。王嘉尔通过甘肃省慈善联合总会捐赠 100 万元人民币。","s":[11],"p":[],"d":"2026-12-15"},{"id":"veteran","c":"捐款拨付","f":0,"h":"尹建敏捐赠 50 万元支持会宁救灾","b":"基金会救灾协调会专刊披露，其中 10 万元用于退役军人帮扶。","s":[11],"p":[],"d":"2026-12-15"},{"id":"gansu1","c":"捐款拨付","f":0,"h":"兰鑫钢铁等 4 家甘肃企业各捐赠 100 万元","b":"中国光彩会公布的名单包括兰鑫钢铁集团、甘肃润泰易德智能科技集团、平凉春生房地产开发公司、天水易德商贸城。","s":[10],"p":[],"d":"2026-12-15"},{"id":"gansu2","c":"捐款拨付","f":0,"h":"兰州红古鑫源天然气等 5 家企业各捐赠 50 万元","b":"中国光彩会附表还列出兰州宏建建业集团、甘肃鸿丰集团、白银市钛能化学集团、甘肃耀望化工。","s":[10],"p":[],"d":"2026-12-15"},{"id":"gansu3","c":"捐款拨付","f":0,"h":"白银中天新材料、甘肃康视达集团各捐 30 万元","b":"甘肃泰友生物科技、中泰万盛集团白银西发建筑工程公司分别捐款 20 万元。","s":[10],"p":[],"d":"2026-12-15"},{"id":"tom","c":"救援服务","f":0,"h":"新东方集团、东方甄选联合提供 100 万元救灾支持","b":"两家企业联合支援甘肃会宁震区，相关信息见中国光彩会名录及企业救灾报道。","s":[10,44],"p":[],"d":"2026-12-15"},{"id":"macao","c":"捐款拨付","f":0,"h":"澳门红十字会决定拨款人民币 30 万元","b":"款项将经中国红十字会总会转至甘肃省红十字会，用于安置受灾群众、采购救灾物资。","s":[49],"p":[],"d":"2026-12-15"},{"id":"pet","c":"捐款拨付","f":0,"h":"乖宝宠物通过中国乡村发展基金会捐赠 50 万元","b":"捐款将支持冬被、热餐等生活保障及灾后重建和产业恢复。","s":[50],"p":[],"d":"2026-12-15"},{"id":"tianjin","c":"捐款拨付","f":0,"h":"天津市红十字会、天津市慈善协会分别支援 10 万元","b":"两笔资金用于紧急救援、转移安置等。天津市甘肃商会也有 40 多家企业参与救援支持。","s":[52,53],"p":[],"d":"2026-12-15"},{"id":"gswomen","c":"捐款拨付","f":0,"h":"甘肃省妇联拨出慰问金 20 万元","b":"省妇联另安排 10 万元采购物资，甘肃省妇女儿童发展基金会已募集价值 57.3 万元的物资。","s":[54],"p":[],"d":"2026-12-15"},{"id":"life","c":"捐款拨付","f":0,"h":"中国人寿白银分公司员工募集 3.3 万元","b":"善款已汇至会宁县慈善会。中国人寿还为救灾提供了价值 5 万元的物资。","s":[55],"p":[],"d":"2026-12-15"},{"id":"one","c":"物资进展","f":0,"h":"壹基金调配逾 4 万件应急物资","b":"14 日，美团、腾讯、支付宝、阿里巴巴公益平台及公益宝贝商家、字节跳动、唯品会等支持的棉衣、棉被和食品分批发往会宁。","s":[8,7],"p":[[7,"已发出","棉衣、棉被和食品分批启运"]],"d":"2026-12-15"},{"id":"stove","c":"物资进展","f":0,"h":"美团、腾讯公益支持的火炉发往会宁","b":"壹基金联合伙伴发运火炉。美团公益基金会和字节跳动公益基金会支持的冬季温暖包也已启运。","s":[7,11],"p":[[7,"已发出","14 日，火炉发往会宁"]],"d":"2026-12-15"},{"id":"water","c":"物资进展","f":0,"h":"甘肃中粮可口可乐调配 24,000 瓶饮用水","b":"壹基金与可口可乐中国系统启动应急饮用水救援，14 日将饮用水发往会宁。","s":[7],"p":[[7,"已发出","14 日，饮用水发往会宁"]],"d":"2026-12-15"},{"id":"milk","c":"物资进展","f":0,"h":"蒙牛调配乳制品、奶粉和电解质水","b":"据壹基金简报，物资包括 1,000 箱乳制品、500 箱乳钙电解质水和 1,200 罐奶粉。","s":[7,44],"p":[[7,"已调拨","14 日调配乳制品等物资"]],"d":"2026-12-15"},{"id":"jd","c":"物资进展","f":0,"h":"京东兰州仓首批救灾物资出库装车","b":"京东、京东健康调集棉被、方便面和药品等，由专车送往会宁。","s":[57,39,10],"p":[[57,"已调拨","兰州仓出库装车"],[39,"已发出","专车启运"]],"d":"2026-12-15"},{"id":"warm","c":"物资进展","f":0,"h":"波司登捐赠价值 1,000 万元的御寒服装","b":"据中国光彩会通报，首批援助物资中已有部分发出。","s":[47,10],"p":[[47,"部分发出","御寒服装分批发运"]],"d":"2026-12-15"},{"id":"qiaodan","c":"物资进展","f":0,"h":"中乔体育联合福建省青少年发展基金会支援灾区","b":"捐赠御寒物资价值 500 万元。安踏、361° 分别联合中国青少年发展基金会提供 2,000 套御寒装备。","s":[58,10],"p":[],"d":"2026-12-15"},{"id":"sports","c":"物资进展","f":0,"h":"匹克、鸿星尔克、富贵鸟捐赠冬装","b":"匹克与中国残疾人福利基金会、鸿星尔克与中华社会救助基金会各支持 2,000 件。富贵鸟与中华慈善总会支持 1,800 件。","s":[58,10],"p":[],"d":"2026-12-15"},{"id":"xtep","c":"物资进展","f":0,"h":"特步和卡尔美分别支持 2,000 件冬衣","b":"两家企业联合中国宋庆龄基金会支持灾区御寒。基金会同时安排 30 万元公募资金支援救灾。","s":[59,10],"p":[],"d":"2026-12-15"},{"id":"shops","c":"物资进展","f":0,"h":"会宁本地超市为灾区提供食品和饮用水","b":"中国光彩会附表列出会宁大润发发到家、会宁上海华联、会宁品优多及太平店泰安福等超市。会宁县汇福集团提供火腿肠和方便面。","s":[10],"p":[],"d":"2026-12-15"},{"id":"heat","c":"物资进展","f":0,"h":"甘肃企业提供取暖炉具、煤炭和御寒物资","b":"兰州华能生态能源科技公司提供采暖炉具和大锅灶。天祝县同德矿业、兰州金土地塑料制品集团提供煤炭。","s":[10],"p":[],"d":"2026-12-15"},{"id":"donategoods","c":"物资进展","f":0,"h":"兰州和盛堂制药等企业、基金会捐赠物资","b":"中国光彩会公布的物资折值中，兰州和盛堂制药为 100 万元，甘肃传祁甘味乳业为 60 万元，泰康溢彩公益基金会为 30 万元。","s":[10],"p":[],"d":"2026-12-15"},{"id":"food2","c":"物资进展","f":0,"h":"思念食品调集 5,000 斤速冻食品","b":"万辰集团发出 6,000 余件生活物资。盼盼食品、农夫山泉和永辉超市等也提供食品、饮用水。","s":[44,10],"p":[],"d":"2026-12-15"},{"id":"med","c":"物资进展","f":0,"h":"美团医药发出 7 万余件应急物资","b":"据救灾协调会专刊，美团还在灾区支持供餐。上海复星公益基金会发出自热米饭、取暖炉和头灯等物资。","s":[11,10],"p":[[11,"已发出","美团医药应急物资启运"]],"d":"2026-12-15"},{"id":"xinjiang","c":"物资进展","f":0,"h":"新疆红石发出 1,000 份温暖包","b":"基金会救灾协调会专刊收录了这批物资的发运消息。小米公益基金会与北京新阳光慈善基金会合作的 500 件棉衣也已启运。","s":[11,44],"p":[[11,"已发出","1,000 份温暖包启运"]],"d":"2026-12-15"},{"id":"sy","c":"物资进展","f":0,"h":"思源采购御寒物资，菓子熟了提供饮品","b":"据基金会救灾协调会汇总，思源采购御寒物资近 30 万元，菓子熟了支持 1,800 箱饮品。","s":[11],"p":[],"d":"2026-12-15"},{"id":"courier","c":"救援服务","f":0,"h":"圆通、极兔等快递企业筹措应急物资","b":"圆通采购防寒衣物、食品和饮用水。极兔甘青宁区域筹措价值 10 万元的救灾物资。","s":[57,10],"p":[],"d":"2026-12-15"},{"id":"logistics","c":"救援服务","f":0,"h":"救灾物资经西安中转，多家企业提供运力","b":"据救灾协调会专刊，招商局慈善基金会支持西安中转仓，货拉拉为 6 家机构提供运力。中国光彩会名录还列出春秋航空免费承运救援物资。","s":[11,10],"p":[],"d":"2026-12-15"},{"id":"communication","c":"救援服务","f":0,"h":"老君坡、平头川两镇启动 5G 异网漫游","b":"甘肃省通信管理局通报，两镇于 14 日 6 时 40 分启动异网漫游。甘肃联通另设寻亲服务专席。","s":[61],"p":[],"d":"2026-12-15"},{"id":"volunteer","c":"救援服务","f":0,"h":"白银、会宁青年志愿者参与搜救和心理支持","b":"当地团组织协调专业救援、医疗和心理志愿服务。甘肃省青少年发展基金会对接了价值 528 万元的御寒物资。","s":[62],"p":[],"d":"2026-12-15"},{"id":"survey","c":"救援服务","f":0,"h":"定西蓝天救援队走访柳家岔村 42 户家庭","b":"爱德基金会与定西市蓝天应急救援队合作，排查柳家岔村上社受灾和安置情况。","s":[0],"p":[],"d":"2026-12-15"},{"id":"claims","c":"救援服务","f":0,"h":"甘肃保险机构已完成 85 件地震相关赔付","b":"据甘肃金融监管局，截至 15 日 18 时，赔付金额为 1,825.91 万元。当地设有 4 个理赔服务点，银行也在帐篷服务点办理挂失、取款等业务。","s":[63],"p":[],"d":"2026-12-15"},{"id":"school","c":"救援服务","f":0,"h":"希望工程计划开展学业帮扶和学校修缮","b":"中国青少年发展基金会的震后支持计划还包括为受灾青少年提供陪伴服务。","s":[11],"p":[],"d":"2026-12-15"},{"id":"platform","c":"救援服务","f":0,"h":"互联网公益平台上线会宁地震救援项目","b":"腾讯公益开启救灾绿色通道。据基金会救灾协调会专刊，截至 14 日 13 时，字节跳动公益平台已有 9 家机构的救援项目上线。","s":[56,11],"p":[],"d":"2026-12-15"},{"id":"campus","c":"安置保障","f":1,"h":"会宁 28,636 名寄宿学生已妥善安置","b":"截至 15 日，会宁县完成 210 所中小学和幼儿园的排查。寄宿学生已安置在安全的教室和教师宿舍，有专人陪护。","s":[69],"p":[],"d":"2026-12-15"},{"id":"youth","c":"公共资金","f":0,"h":"共青团甘肃省委拨付 10 万元专项团费","b":"资金用于支持会宁县各级团组织参与抗震救灾，包括群众转移安置、物资转运和心理疏导等工作。","s":[70],"p":[],"d":"2026-12-15"},{"id":"red","c":"物资进展","f":0,"h":"甘肃省红十字会调拨 4,000 余件套物资","b":"省红十字会派出应急救援队，并调拨了棉帐篷、棉被、取暖炉、折叠床、赈济家庭包、卫生包和应急厕所等。","s":[71],"p":[[71,"已调拨","向会宁调拨安置、御寒和卫生用品"]],"d":"2026-12-15"},{"id":"jiuquan","c":"物资进展","f":0,"h":"酒泉连夜装车，向会宁发运御寒物资","b":"酒泉市民政部门优先调配了棉帐篷、火炉、棉大衣和棉被，同车还有折叠床、床垫和吊挂式照明灯等。","s":[72],"p":[[72,"已发出","酒泉发往会宁"]],"d":"2026-12-15"},{"id":"coal","c":"物资进展","f":0,"h":"宁夏能源向西吉安置点运送 40 吨取暖煤","b":"中铝集团旗下宁夏能源还向宁夏固原市西吉县调拨了一批抗震救灾物资。","s":[73],"p":[[73,"已发出","取暖用煤运往西吉"]],"d":"2026-12-15"},{"id":"alu","c":"物资进展","f":0,"h":"兰州铝业将 50 顶棉帐篷和 500 箱自热食品运往会宁","b":"中铝集团旗下兰州铝业还筹措了棉大衣、棉被、棉手套、棉鞋和矿泉水等生活物资。","s":[73],"p":[[73,"已发出","帐篷和生活物资运往会宁"]],"d":"2026-12-15"},{"id":"bank","c":"救援服务","f":0,"h":"农业银行会宁县 9 个网点正常营业","b":"据 15 日报道，甘肃省分行还筹措了价值 8.17 万元的首批捐赠物资，包括棉大衣、被褥等。","s":[74],"p":[],"d":"2026-12-15"},{"id":"xiejia","c":"安置保障","f":1,"h":"谢家岔村安置点已搭起 4 间活动板房","b":"据新华社报道，截至 15 日下午，中国安能救援队伍在会宁县老君坡镇谢家岔村已搭建 4 间活动板房。该安置点计划搭建 100 间。","s":[75],"p":[],"d":"2026-12-15"},{"id":"hospital","c":"救援服务","f":1,"h":"会宁地震危重伤员分批转至省级医院救治","b":"据新华社 15 日晚报道，轻伤人员在会宁县内医院接受治疗，危重伤员分批转至甘肃省人民医院、甘肃省中医院等医院。","s":[76],"p":[],"d":"2026-12-15"},{"id":"county","c":"安置保障","f":1,"h":"甘肃设置 22 个转移安置点，安置 2,180 户群众","b":"14 日晚新闻发布会通报，7,525 人已通过投亲靠友、搭设帐篷、就近转移等方式安置。市县调拨了 812 套活动板房、1,530 顶帐篷和 600 个火炉。","s":[12,13,14],"p":[],"d":"2026-12-14"},{"id":"central","c":"物资进展","f":1,"h":"1.3 万件中央救灾物资运抵甘肃、宁夏，陆续发放","b":"14 日 16 时，首批物资运抵会宁。截至当晚 21 时 30 分，两地已收到棉帐篷、火炉、防寒服等 1.3 万件物资。","s":[15,16,17],"p":[[17,"已调拨","12 月 14 日，向甘肃、宁夏调拨 1.4 万余件"],[16,"已抵达","14 日 16 时，首批运抵会宁"],[15,"发放中","截至 21 时 30 分，两地到货 1.3 万件，陆续发放"]],"d":"2026-12-14"},{"id":"ali","c":"物资进展","f":1,"h":"阿里巴巴首批 1.5 万件生活物资发往会宁","b":"盒马调集自热饭、保暖衣物等物资，由菜鸟于 14 日下午发出。","s":[18,19],"p":[[18,"已发出","12 月 14 日下午，菜鸟发运首批生活物资"]],"d":"2026-12-14"},{"id":"noodles","c":"救援服务","f":1,"h":"会宁县城餐饮团队在柳家岔村煮起牛肉面","b":"14 日 17 时，一支餐饮团队抵达村里，一小时内为群众送上百余碗牛肉面。另有本地餐厅带着约 500 份餐食出发。","s":[20,21],"p":[],"d":"2026-12-14"},{"id":"quake","c":"灾情通报","f":1,"h":"甘肃白银市会宁县发生 5.8 级地震","b":"中国地震台网测定，地震发生在 2026 年 12 月 14 日 5 时 13 分，震源深度 10 公里。国家地震灾害和自然灾害救助应急响应当日均升至二级。","s":[17,22],"p":[],"d":"2026-12-14"},{"id":"need-by","c":"需求公告","f":0,"h":"白银市红十字会公布会宁震区所需物品","b":"12 月 14 日公告列出棉帐篷、活动板房、床具、被服、取暖设备、饮水、食品、照明用品和部分药品等。","s":[24],"p":[],"d":"2026-12-14"},{"id":"snow","c":"灾情通报","f":0,"h":"会宁在地震发生时正经历持续降雪","b":"中国气象局监测显示，12 日中午至 14 日 8 时，会宁累计降雪量 5.7 毫米，积雪深度 3 厘米。","s":[27],"p":[],"d":"2026-12-14"},{"id":"fund","c":"公共资金","f":0,"h":"中央财政向甘肃、宁夏拨付 1.4 亿元救灾资金","b":"财政部、应急管理部 14 日拨付资金，支持两地开展抢险救援、转移安置、排险及民房修复等工作。","s":[35],"p":[],"d":"2026-12-14"},{"id":"invest","c":"公共资金","f":0,"h":"国家发展改革委安排 1 亿元中央预算内投资","b":"支持甘肃、宁夏震区受损基础设施和公共服务设施应急恢复。","s":[36],"p":[],"d":"2026-12-14"},{"id":"heaters","c":"物资进展","f":0,"h":"阿里巴巴筹备 500 台电暖器","b":"阿里巴巴 14 日介绍，考虑到会宁及周边降温降雪，正在筹备电暖器送往灾区。","s":[18,19],"p":[[18,"筹备中","14 日公布 500 台电暖器筹备计划"]],"d":"2026-12-14"},{"id":"elder","c":"物资进展","f":0,"h":"中华社会救助基金会送达 650 套老年羽绒服套装","b":"基金会 14 日通报，御寒套装已运抵灾区，另有 90 套应急板房启运。","s":[40],"p":[[40,"已抵达","14 日，650 套老年羽绒服套装运抵灾区"]],"d":"2026-12-14"},{"id":"aged","c":"物资进展","f":0,"h":"老年人御寒物资陆续抵达安置点","b":"中国老龄事业发展基金会联合会宁瑞祥养老服务中心等筹措了棉被、棉衣、防潮睡袋、电热毯各 500 份，优先保障高龄、独居和失能半失能老人。","s":[41],"p":[[41,"陆续抵达","御寒物资分批送到安置点"]],"d":"2026-12-14"},{"id":"sichuan","c":"捐款拨付","f":0,"h":"四川省红十字基金会拨付首笔 10 万元","b":"14 日 15 时，救援项目通过腾讯公益、支付宝公益共筹得 139,297.62 元。16 时，基金会拨出 10 万元。","s":[51],"p":[],"d":"2026-12-14"},{"id":"sc","c":"物资进展","f":0,"h":"四川省红十字会从阿坝州调拨冬季家庭包和棉被","b":"调往甘肃的物资包括 400 个冬季家庭包、500 床棉被，合计价值 12.96 万元。","s":[51],"p":[[51,"已调拨","14 日从阿坝州调拨"]],"d":"2026-12-14"},{"id":"crcf","c":"物资进展","f":0,"h":"中国红十字基金会发出 1,300 只赈济家庭箱","b":"支付宝公益网友支持 400 只，小米公益基金会、字节跳动公益基金会和货拉拉各支持 300 只。","s":[48],"p":[[48,"已发出","赈济家庭箱启运"]],"d":"2026-12-14"},{"id":"light","c":"物资进展","f":0,"h":"中国红十字基金会发运保暖包和应急灯","b":"腾讯公益慈善基金会支持 500 个保暖包，滴滴支持 1,000 只应急灯。伊利集团还捐赠了 1,000 箱奶粉、牛奶等。","s":[48,56],"p":[[48,"已发出","保暖包和应急灯起运"]],"d":"2026-12-14"},{"id":"coordinated","c":"物资进展","f":0,"h":"应急管理部协调 20 家基金会支援甘肃、宁夏","b":"14 日晚通报，协调援助的 13 万件物资包括取暖器、温暖包和应急热餐等。","s":[15,60],"p":[],"d":"2026-12-14"},{"id":"transport","c":"救援服务","f":0,"h":"甘肃邮政开通免费救灾物资寄递和捐款汇兑服务","b":"据甘肃省邮政管理局，白银顺丰安排厢式货车免费运送棉衣、棉被、帐篷和折叠床。韵达调配救援车辆。","s":[57],"p":[],"d":"2026-12-14"},{"id":"mealcar","c":"救援服务","f":0,"h":"面向受灾老人的助餐车从重庆出发","b":"中国老龄事业发展基金会联合腾讯公益、重庆蓝天救援力量，14 日派出助餐车，支持一线热餐供应。","s":[41],"p":[],"d":"2026-12-14"},{"id":"student","c":"救援服务","f":0,"h":"多所高校为家中受灾学生开放临时困难补助","b":"安徽农业大学启动专项资助，华北水利水电大学接受临时困难补助和寒假返乡路费申请。厦门大学通知列明本校申请截止时间为 12 月 17 日 12 时。","s":[64,65,66],"p":[],"d":"2026-12-14"},{"id":"hotel","c":"救援服务","f":0,"h":"飞猪、携程公布受影响酒店订单退改政策","b":"飞猪政策涉及震前预订、14 至 16 日入住白银受影响酒店的订单。携程政策还涉及宁夏西吉，具体适用范围见平台公告。","s":[67,45],"p":[],"d":"2026-12-14"},{"id":"local","c":"救援服务","f":0,"h":"滴滴支持当地社会组织参与救援","b":"受支持的机构包括甘肃一山一水和白银市平川区汇川社会工作服务机构，协助当地开展救援。","s":[45],"p":[],"d":"2026-12-14"},{"id":"rescue","c":"救援服务","f":0,"h":"应急管理部调派工程救援力量赴震区","b":"14 日调派的救援力量包括中国安能、中国中铁、中国铁建等单位的 80 名工程救援人员和 21 名社会救援人员。","s":[68],"p":[],"d":"2026-12-14"}],"sources":[{"key":"0cc3750f93b285","d":"2026-12-15","o":"爱德基金会","t":"多批物资运抵受灾地区","u":"https://mp.weixin.qq.com/s?__biz=MjM5NzE5MjI0MA==&mid=2654382981&idx=1&sn=bb64ea575a461c16ab317b83638e9ee7&scene=21"},{"key":"b894b13c448a25","d":"2026-12-15","o":"中国社会福利基金会","t":"会宁地震募捐与善款拨付一号公告","u":"https://www.cswef.org/index.php/cswef/news/detail/id/1783.html"},{"key":"1389a0e6f1c344","d":"2026-12-15","o":"央视网 · 焦点访谈","t":"会宁与西吉两地安置进展","u":"https://news.cctv.com/2026/12/15/ARTIuVrx04frQVBGWNzXLkgD261215.shtml"},{"key":"a55fbc50c4d189","d":"2026-12-14","o":"人道救援 · 中国乡村发展基金会","t":"棉大衣抵达一线和物资起运清单","u":"https://mp.weixin.qq.com/s?__biz=MzA4NzMwODMxMQ==&mid=2651243500&idx=1&sn=83954f293414ff0d1bcc678e966cbabd&scene=21"},{"key":"797b8edd505bb8","d":"2026-12-15","o":"中国乡村发展基金会 · 新浪微博","t":"会宁救援启动及起运清单","u":"https://www.sina.cn/news/detail/5376325584160107.html"},{"key":"16e83ed4af3c04","d":"2026-12-15","o":"应急管理部","t":"四支安全生产应急救援队伍在会宁的工作进展","u":"https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261215_742858.shtml"},{"key":"a5e68aa06fecb3","d":"2026-12-15","o":"央视新闻 · 每日甘肃网","t":"两镇推进活动板房搭建","u":"https://gansu.gansudaily.com.cn/system/2026/12/15/031473354.shtml"},{"key":"569d7d8ee24796","d":"2026-12-15","o":"壹基金","t":"壹基金2026救灾播报047","u":"https://onefoundation.cn/news/6b201e9fb7427a1bb5/"},{"key":"a09bc50e28d023","d":"2026-12-14","o":"壹基金","t":"会宁地震首批物资调配","u":"https://onefoundation.cn/news/6b1ff645bb82ae51e8/"},{"key":"016c55f39fd0aa","d":"2026-12-15","o":"新甘肃 · 甘肃日报","t":"热饭和生活必需品保供进度","u":"https://gansu.gansudaily.com.cn/system/2026/12/15/031473355.shtml"},{"key":"76205a8167d721","d":"2026-12-15","o":"中国光彩事业促进会","t":"民营企业支援情况及两张附表（15日17时）","u":"https://www.cspgp.org.cn/gzdt/202612/t20261215_334236.html"},{"key":"7d2682d5689e8f","d":"2026-12-15","o":"基金会救灾协调会 · 成都合众公益发展中心","t":"甘肃会宁5.8级地震专刊01","u":"https://mp.weixin.qq.com/s/fp9HEGMpMEyQ88-eXAM44w"},{"key":"48f881b81c432b","d":"2026-12-14","o":"甘肃省政府新闻办 · 每日甘肃网","t":"会宁5.8级地震新闻发布会实录","u":"https://gansu.gansudaily.com.cn/system/2026/12/14/031472971.shtml"},{"key":"c7472d4073d5f7","d":"2026-12-14","o":"新华社","t":"甘肃灾区道路抢通及转移安置","u":"https://www.xinhuanet.com/politics/20261214/4661f1c5f65544159fff84da211bdb70/c.html"},{"key":"ac9d9920bd37b5","d":"2026-12-14","o":"新华社","t":"甘肃设立 22 个转移安置点","u":"https://www.news.cn/20261214/f5da9fca34c54a02875f4bbe763e98d8/c.html"},{"key":"9171a5b2b38d12","d":"2026-12-14","o":"应急管理部","t":"中央救灾物资运抵甘肃、宁夏地震灾区","u":"https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261214_742697.shtml"},{"key":"3f3e3643ff84ca","d":"2026-12-14","o":"应急管理部","t":"首批中央救灾物资运抵会宁","u":"https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261214_742638.shtml"},{"key":"028b59faf1346b","d":"2026-12-14","o":"应急管理部","t":"地震台网测定与国家三级响应","u":"https://www.mem.gov.cn/xw/yjyw/202612/t20261214_742516.shtml"},{"key":"d4852b4c02fbc4","d":"2026-12-14","o":"新华网","t":"阿里巴巴首批生活物资已发出","u":"https://www3.xinhuanet.com/tech/20261214/99007d37b5184c59986abb2614053252/c.html"},{"key":"569268b9d8634a","d":"2026-12-14","o":"新浪科技","t":"阿里巴巴首批物资与卫生用品","u":"https://finance.sina.com.cn/jjxw/2026-12-14/doc-inkeasup4696588.shtml"},{"key":"57c73f001c966c","d":"2026-12-14","o":"新华社","t":"震区热饭暖人心","u":"https://www1.xinhuanet.com/politics/20261214/1b535000fe1c4a6fa3d916ca25808cbd/c.html"},{"key":"ce64de66b1cdf5","d":"2026-12-14","o":"上游新闻","t":"本地餐厅送餐赴柳家岔村","u":"https://www.thepaper.cn/newsDetail_forward_34697198"},{"key":"a39e732d1c7d1a","d":"2026-12-14","o":"应急管理部","t":"地震灾害和自然灾害救助响应均升至二级","u":"https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261214_742579.shtml"},{"key":"804e2d5acb56b9","d":"2026-12-15","o":"甘肃省红十字会、省慈善联合总会 · 新甘肃","t":"两份12月14日募捐倡议","u":"https://gansu.gansudaily.com.cn/system/2026/12/15/031473132.shtml"},{"key":"79becf5568149b","d":"2026-12-14","o":"白银市红十字会 · 澎湃新闻","t":"会宁地震社会捐赠公告","u":"https://www.thepaper.cn/newsDetail_forward_34694157"},{"key":"0ce8549d058095","d":"2026-12-14","o":"新华社","t":"宁夏西吉震后安置","u":"https://www.news.cn/local/20261214/c5747075a9994529a190e7072aef1f11/c.html"},{"key":"900092e595ae93","d":"2026-12-15","o":"新华社","t":"各地各部门开展会宁地震抢险救灾","u":"https://www.xinhuanet.com/politics/leaders/20261215/ec8e7640590043e3af9668386119f071/c.html"},{"key":"96b0566248bdb2","d":"2026-12-14","o":"中国气象局 · 中国天气网","t":"会宁震区降雪实况","u":"https://uc.weather.com.cn/news/2026/12/4896125.shtml"},{"key":"928819d40fef77","d":"2026-12-15","o":"新华社","t":"爱心物资陆续抵达会宁地震灾区","u":"https://www.xinhuanet.com/politics/20261215/7bce949a9d5b477e8243d51e07543340/c.html"},{"key":"44ecd6521d9a78","d":"2026-12-15","o":"新华社","t":"会宁震后首个安置夜","u":"https://www.xinhuanet.com/politics/20261215/068362c66ae14f0f9af7b3cffe87854a/c.html"},{"key":"8a62753e090f7f","d":"2026-12-15","o":"央广网 · 中国之声","t":"伤员救治、群众安置与进村难题","u":"https://china.cnr.cn/gdgg/20261215/t20261215_527904500.shtml"},{"key":"ef180a807d03bf","d":"2026-12-15","o":"中国青年报客户端","t":"西吉震湖乡震后第一晚","u":"https://news.youth.cn/jsxw/202612/t20261215_17015152.htm"},{"key":"e76988f318226c","d":"2026-12-15","o":"人民网宁夏频道","t":"宁夏移动在西吉保通信并参与安置","u":"https://nx.people.com.cn/n2/2026/1215/c192493-41779825.html"},{"key":"ecc41adec75f79","d":"2026-12-15","o":"国家能源局 · 甘肃能源监管办","t":"震后电力恢复进度","u":"https://www.nea.gov.cn/20261215/31b2dba55fa4473ca97adec834c4399c/c.html"},{"key":"14964af4b9737e","d":"2026-12-15","o":"全国妇联宣传部 · 中国妇女报 · 澎湃号","t":"中国儿基会、中国妇基会联合响应","u":"https://www.thepaper.cn/newsDetail_forward_34703532"},{"key":"04edb38ce4f920","d":"2026-12-14","o":"财政部","t":"中央自然灾害救灾资金拨付","u":"https://zyhj.mof.gov.cn/gzdt/202612/t20261214_4006450.htm"},{"key":"622d902aa41149","d":"2026-12-14","o":"国家发展改革委","t":"中央预算内投资安排","u":"https://www.ndrc.gov.cn/fggz/202612/t20261214_1410567.html"},{"key":"f8439002ea0b65","d":"2026-12-14","o":"中国新闻网","t":"甘肃、宁夏各预拨2000万元","u":"https://www.chinanews.com/sh/2026/12-14/10748202.shtml"},{"key":"b951ab3015e4b7","d":"2026-12-15","o":"新华社","t":"全国总工会下拨工会救灾资金","u":"https://www.news.cn/20261215/543303b8792d4f97bc0581da7a34dd2a/c.html"},{"key":"058860ba828fa4","d":"2026-12-15","o":"网经文摘 · 潮新闻","t":"互联网平台会宁救灾行动汇编","u":"https://tidenews.com.cn/tmh_news.html?id=6b210d8035f37500014caf7d"},{"key":"3b33372d9229df","d":"2026-12-14","o":"中华社会救助基金会","t":"驰援甘肃会宁地震灾区（一）","u":"https://mp.weixin.qq.com/s?__biz=MjM5NjMwNzE4NA==&mid=2659769428&idx=1&sn=7317c20c2445167c48e8afbd795a3629&scene=21"},{"key":"eed505229ca672","d":"2026-12-14","o":"中国老龄事业发展基金会","t":"老年人御寒物资及热餐保障","u":"https://mp.weixin.qq.com/s?__biz=MzA3Mzg5NjM5Mg==&mid=2247562601&idx=1&sn=d4503fb126ad077f3f15fc05ca624dc5&scene=21"},{"key":"b9385bcd593834","d":"2026-12-15","o":"苏州弘化社慈善基金会","t":"会宁救灾募款及米面油运抵","u":"https://mp.weixin.qq.com/s?__biz=MjM5Njc5MjEwMA==&mid=2655826563&idx=1&sn=8241e5c501983332c7a2e228bb481f04&scene=21"},{"key":"7420d91fdd3f7d","d":"2026-12-15","o":"新甘肃 · 甘肃日报","t":"中国华能通过白银市红十字会捐赠","u":"https://gansu.gansudaily.com.cn/system/2026/12/15/031473341.shtml"},{"key":"3a0270a52b7107","d":"2026-12-15","o":"大河财立方","t":"多家企业向会宁捐赠款物","u":"https://www.dahecube.com/article/295894.html"},{"key":"7239cf02586370","d":"2026-12-14","o":"凤凰网 · 大风号","t":"多家企业启动会宁地震响应","u":"https://feng.ifeng.com/c/8yquHpY7Ble"},{"key":"3b326d8ed16e8a","d":"2026-12-14","o":"中国金属学会","t":"中国科技发展基金会捐款决定","u":"https://www.csm.org.cn/col/col6290/art/2026/art_71870c61c26b0600a55a94b64c529fff.html"},{"key":"ca120f6f1d1b24","d":"2026-12-15","o":"中国光彩事业促进会","t":"民企捐赠首批统计（14日18时）","u":"https://www.cspgp.org.cn/tzxy/202612/t20261215_334183.html"},{"key":"14d150981707cb","d":"2026-12-14","o":"中国红十字基金会","t":"会宁地震救灾简报，3800件应急物资","u":"https://www.crcf.org.cn/mob/article.thtml?cid=20495&classFlag=rdjs_xinwenzhongxin"},{"key":"aa4e59f4fd285f","d":"2026-12-15","o":"澳门中联办 · 人民日报客户端","t":"澳门红十字会紧急拨款决定","u":"https://www.zlb.gov.cn/20261215/b002958dda3e4a7cb4c8dfee76319273/c.html"},{"key":"74a9dd14fa4e83","d":"2026-12-15","o":"新京报","t":"乖宝宠物通过中国乡村发展基金会捐款","u":"https://www.bjnews.com.cn/detail/1797342563168169.html"},{"key":"99e5064dc1d126","d":"2026-12-14","o":"中国新闻网","t":"四川省红十字会首批物资和资金","u":"https://www.chinanews.com/sh/2026/12-14/10748578.shtml"},{"key":"ff4a912ad1714e","d":"2026-12-15","o":"天津日报","t":"天津援甘救援和款项拨付","u":"https://epaper.tianjinwe.com/tjrb/html/2026-12/15/content_143082_4109327.htm"},{"key":"bc589b59918e1b","d":"2026-12-15","o":"天津广播电视台","t":"天津多部门支援会宁","u":"https://news.enorth.com.cn/system/2026/12/15/060102168.shtml"},{"key":"6fbda1829fe0c3","d":"2026-12-15","o":"中国甘肃网","t":"妇联系统筹集救灾款物","u":"https://gansu.gscn.com.cn/system/2026/12/15/013596257.shtml"},{"key":"b405d0d9537f95","d":"2026-12-15","o":"每日甘肃网","t":"中国人寿甘肃省分公司首批赔付与救助","u":"https://gansu.gansudaily.com.cn/system/2026/12/15/031473513.shtml"},{"key":"7bfff10788412f","d":"2026-12-14","o":"第一财经","t":"腾讯公益救灾绿色通道","u":"https://www.yicai.com/brief/103481765.html"},{"key":"3b18bcdf2bb5ce","d":"2026-12-14","o":"甘肃省邮政管理局","t":"寄递企业支援会宁地震灾区","u":"https://gs.spb.gov.cn/gssyzglj/c100057/c100060/202612/1f1d5e21798e495a9502ed3c1ed3622b.shtml"},{"key":"24676c7479a518","d":"2026-12-15","o":"晋江经济报","t":"晋江企业向会宁调配御寒物资","u":"https://www.ijjnews.com/zygl/rdxw/2026-12-15/516293.shtml"},{"key":"45b4729736267d","d":"2026-12-15","o":"甘肃日报","t":"中国宋庆龄基金会携手企业支援会宁","u":"https://gansu.gansudaily.com.cn/system/2026/12/15/031473074.shtml"},{"key":"605bb9b66e673c","d":"2026-12-14","o":"应急管理部 · 新华网","t":"甘宁两地中央物资到货及社会协同","u":"https://www.news.cn/20261214/744ae4178db6443abc267711549207bf/c.html"},{"key":"1e6a21379c3973","d":"2026-12-15","o":"甘肃省通信管理局","t":"两镇异网漫游与应急通信保障","u":"https://gsca.miit.gov.cn/xwdt/gzdt/art/2026/art_00b58f40b1d943b89f1e8fdef29dc29a.html"},{"key":"b00c27d2fa44c4","d":"2026-12-15","o":"中国青年报","t":"甘肃本地青年志愿服务与筹备物资","u":"https://news.youth.cn/gn/202612/t20261215_17015485.htm"},{"key":"d2c2ce7ac518db","d":"2026-12-15","o":"央视新闻 · 新京报","t":"甘肃金融监管局公布保险赔付进展","u":"https://www.bjnews.com.cn/detail/1797336615129206.html"},{"key":"d7e28529d2d159","d":"2026-12-14","o":"安徽农业大学","t":"地震受灾学生专项资助通知","u":"https://xgb.ahau.edu.cn/info/1034/78153.htm"},{"key":"dbe513882bfdf2","d":"2026-12-14","o":"华北水利水电大学","t":"临时困难补助及寒假返乡路费申请","u":"https://www2.ncwu.edu.cn/xsc/info/1013/4183.htm"},{"key":"6fca79ff8ac306","d":"2026-12-14","o":"厦门大学","t":"受灾学生临时困难补助通知","u":"https://xsc.xmu.edu.cn/info/1017/113152.htm"},{"key":"00d0e7468b1d5b","d":"2026-12-14","o":"澎湃新闻","t":"飞猪公布受影响酒店订单退改安排","u":"https://m.thepaper.cn/newsDetail_forward_34695130"},{"key":"4e9109da69e4f2","d":"2026-12-14","o":"应急管理部","t":"调派中央企业工程救援力量","u":"https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261214_742667.shtml"},{"key":"a061c5118d9551","d":"2026-12-15","o":"新华社 · 每日甘肃网","t":"会宁县完成学校排查","u":"https://gansu.gansudaily.com.cn/system/2026/12/15/031473357.shtml"},{"key":"56a017c79625d8","d":"2026-12-15","o":"中国甘肃网","t":"共青团甘肃省委划拨专项团费","u":"https://gansu.gscn.com.cn/system/2026/12/15/013596176.shtml"},{"key":"6aed21d7441dc5","d":"2026-12-15","o":"中国甘肃网","t":"甘肃省红十字会调拨救灾物资","u":"https://gypd.gscn.com.cn/system/2026/12/15/013596407.shtml"},{"key":"2e493aa6911ad3","d":"2026-12-15","o":"中新网甘肃","t":"酒泉连夜装车发运御寒物资","u":"https://www.gs.chinanews.com.cn/news/2026/12-15/398881.shtml"},{"key":"dae6cad2b628e0","d":"2026-12-15","o":"中新网甘肃","t":"中铝集团支援会宁和西吉","u":"https://www.gs.chinanews.com.cn/news/2026/12-15/398892.shtml"},{"key":"f0eaecf28a1f19","d":"2026-12-15","o":"中新网甘肃","t":"农行甘肃省分行开展应急金融服务","u":"https://www.gs.chinanews.com.cn/news/2026/12-15/398890.shtml"},{"key":"fcbb4b7bbd9bea","d":"2026-12-15","o":"新华社","t":"谢家岔村开始搭建活动板房","u":"https://www.news.cn/politics/20261215/92105aac9b504a4e80b6c64462ee9af8/c.html"},{"key":"d073f286e8b38b","d":"2026-12-15","o":"新华社","t":"会宁地震危重伤员转至省级医院","u":"https://www.news.cn/20261215/16e56baf1eee4e56bbd6f2bc7f0a0240/c.html"}],"topics":["物资进展","捐款拨付","救援服务","安置保障","需求公告","灾情通报","公共资金"]}</script>
+<script>
+'use strict';
+const $=sel=>document.querySelector(sel), $$=sel=>Array.from(document.querySelectorAll(sel));
+const {items,sources,topics,overview}=JSON.parse($('#public-data').textContent);
+const paths={
+focus:'M14 2 4 14h7l-1 8 10-13h-7z',all:'M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1',
+material:'M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5',
+money:'M3 14h3l4-2h4a2 2 0 0 1 0 4h-4m5 0 5-3c2-1 3 2 1 3l-7 5H9l-4-2H2M15 10 9 5a3 3 0 0 1 6-2 3 3 0 0 1 6 2Z',
+help:'M20 13c5-8-4-14-8-7-4-7-13-1-8 7l8 8zM2 12h5l2-3 3 6 2-3h7',
+stay:'M2 20 12 4l10 16H2ZM8 20l4-7 4 7M10 2l4 5m0-5-4 5',
+needs:'M3 6h3l13-4v17L6 15H3ZM6 6v9l2 6h3l-2-5M22 9v3',
+quake:'M2 12h5l3-9 4 18 3-9h5',public:'M2 9 12 3l10 6H2Zm3 3v6m5-6v6m4-6v6m5-6v6M2 21h20',
+sources:'M3 6l9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4',
+saved:'M5 4q0-2 2-2h10q2 0 2 2v18l-7-5-7 5z',search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0m-2 6 6 6',
+date:'M4 5h16a1 1 0 0 1 1 1v14H3V6a1 1 0 0 1 1-1M7 3v4m10-4v4M3 10h18',
+down:'M6 9l6 6 6-6',next:'M9 6l6 6-6 6',back:'m15 6-6 6 6 6',link:'M6 18 18 6H8m10 0v10',right:'M3 12h18m-7-7 7 7-7 7',
+download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',doc:'M5 2h10l5 5v15H5zM14 2v6h6M9 13h7m-7 4h7',
+code:'m7 7-5 5 5 5m10-10 5 5-5 5m-3-14-4 18'
+};
+const icon=k=>'<svg aria-hidden="true" class="i" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
+const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const link=(s,title)=>'<a class="external" target="_blank" rel="noopener noreferrer" href="'+esc(s.u)+'" title="'+esc(s.o+' · '+s.t)+'">'+esc(title||s.o)+icon('link')+'</a>';
+const short=d=>Number(d.slice(5,7))+' 月 '+Number(d.slice(8))+' 日';
+const full=d=>d.slice(0,4)+' 年 '+short(d);
+const days=[...new Set(sources.map(s=>s.d))].sort().reverse();
+const routes=['material','money','help','stay','needs','quake','public'];
+const names={focus:'重点动态',all:'全部动态',saved:'我的收藏',sources:'数据来源'};
+topics.forEach((c,i)=>names[routes[i]]=c);
+const sortNav=['focus','all','saved','needs','material','money','help','stay','quake','public','sources'];
+const groups=['政府部门','公益组织','新闻媒体','高校及学会'];
+function grouping(s){
+ if(/大学|学会$/.test(s.o))return 3;
+ if(/基金会|光彩事业|红十字会|慈善联合总会/.test(s.o))return 1;
+ if(/管理部|能源局|省政府|财政部|发展改革委|气象局|管理局|中联办|全国妇联/.test(s.o))return 0;
+ return 2
+}
+const backrefs=sources.map((s,n)=>items.filter(it=>it.s.includes(n)));
+const dbKey='huining:stars:1';
+let saved=new Set();
+try{saved=new Set(JSON.parse(localStorage.getItem(dbKey)||'[]'))}catch{}
+let mode='focus',term='',day='',stage='',group=-1,limit=18,one=null,ref=null,sample=0,filtered=[],timer;
+function mountain(){
+ let svg='<defs><linearGradient id="edge"><stop stop-color="#fafaf6"/><stop offset=".37" stop-color="#fafaf6" stop-opacity="0"/></linearGradient><pattern id="sun" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#f9d4ba" stroke-width="1" d="M0 0h4"/></pattern></defs>';
+ svg+='<circle cx="416" cy="98" r="44" fill="#e38657"/><circle cx="416" cy="98" r="44" fill="url(#sun)"/>';
+ const specs=[
+ [171,154,130,141,114,124,116,92,106,111,92,83,99],
+ [193,180,160,153,138,155,148,135,154,132,114,126,109],
+ [216,196,182,174,157,169,151,173,179,156,145,132,141],
+ [232,213,206,188,194,201,187,177,160,177,172,149,162],
+ [260,244,233,221,204,216,205,221,200,187,172,195,177],
+ [278,265,238,234,228,248,239,224,236,217,207,191,214]];
+ const colors=['#e8ece2','#dce7dd','#c9ded2','#a6c9b8','#6fa89b','#377f78'];
+ const ridge=(j,x,k=0)=>{
+ const row=specs[j],z=(x+5)/52,a=Math.max(0,Math.min(11,Math.floor(z))),b=z-a;
+ return row[a]+(row[a+1]-row[a])*(b*b*(3-2*b)) + 2.2*Math.sin(x/15+j*3+k/11)+1.6*Math.sin(x/7+j*5+k/15)+.68*Math.cos(x/3.1+j)+k*(1+.22*Math.sin(x/37+j*2))};
+ for(let j=0;j<6;j++){
+ for(let k=0;k<90;k+=3.4){
+ let d='';for(let x=-4;x<=616;x+=3)d+=(d?'L':'M')+x+','+ridge(j,x,k).toFixed(1);
+ if(!k)svg+='<path fill="'+colors[j]+'" d="'+d+'V295H-5Z"/>';
+ svg+='<path d="'+d+'" fill="none" stroke="'+(j>3?'#fafaf6':'#367e72')+'" opacity="'+(k?.32:.57)+'" stroke-width="'+(k?.55:.86)+'"/>';
+ }
+ if(j===3){
+ for(const [x,w] of [[370,13],[395,20],[423,11],[438,9],[462,16]]){
+ const y=ridge(j,x,7);
+ svg+='<g transform="translate('+x+' '+y+')"><rect y="-9" width="'+w+'" height="10" fill="#fefae8"/><path fill="#2e6361" d="M-2-9l5-5h'+(w-5)+'l5 5z"/><rect x="4" y="-6" width="3" height="6" fill="#bd6541"/></g>';
+ }
+ }
+ }
+ svg+='<path d="M-10 0h635v260H-10z" fill="url(#edge)"/>';
+ $('#ridge').innerHTML=svg;
+}
+mountain();
+$$('.brand').forEach(a=>a.innerHTML='<svg aria-hidden="true" width="42" height="40" viewBox="0 0 48 42"><circle fill="#d86b3f" cx="36" cy="8" r="5"/><path d="m2 35 15-26 16 26H2m14 0 11-18 17 18H31" stroke-width="3.4" stroke-linejoin="round" fill="none" stroke="#076961"/></svg><span>会宁震援<small>HUINING RELIEF</small></span>');
+$('#glass').innerHTML=icon('search');$('#repo').insertAdjacentHTML('afterbegin',icon('code'));
+$('#sintro').innerHTML='<span>收录 '+sources.length+' 篇公开资料，整理出 '+items.length+' 条动态。按发布方分类，点选类别查看原文。</span><a href="#all" class="pill primary">浏览全部动态 '+icon('right')+'</a>';
+function matches(it,key){return key==='focus'?it.f:key==='all'?true:key==='saved'?saved.has(it.id):it.c===names[key]}
+function nav(){
+ const current=ref!==null?'sources':mode;
+ function node(key,tiny){
+ let total=key==='sources'?sources.length:items.filter(it=>matches(it,key)).length;
+ return '<a href="#'+key+'"'+(current===key?' aria-current="page"':'')+'>'+(tiny?'':icon(key))+names[key]+(tiny||key==='focus'?'':'<small>'+total+'</small>')+'</a>'
+ }
+ $('#desktop').innerHTML=sortNav.map((k,n)=>(n===0?'<div class="divider">浏览</div>':n===3?'<div class="divider">按主题</div>':n===10?'<div class="split"></div>':'')+node(k,false)).join('');
+ $('#mobile').innerHTML=['focus','all','material','money','needs','help','stay','sources','quake','public','saved'].map(k=>node(k,true)).join('');
+ const active=$('#mobile [aria-current]');if(active)$('#mobile').scrollLeft=Math.max(0,active.offsetLeft-50);
+ $('.brandline').innerHTML='<strong>12·14 会宁地震</strong>'+icon('next')+(one?'动态详情':names[current]);
+}
+function diagram(){
+ const examples=items.filter(i=>i.s.length>1&&i.f);if(!examples.length)examples.push(items[0]);
+ const it=examples[(sample+1)%examples.length];
+ const src=sources[it.s[0]], order=sources.map((s,n)=>n).sort((a,b)=>grouping(sources[a])-grouping(sources[b]));
+ let draw='<defs><linearGradient id="mist"><stop stop-color="#fafaf6"/><stop offset=".18" stop-color="#fafaf6" stop-opacity="0"/></linearGradient></defs>';
+ let hot='',j=0;
+ for(let g=0;g<4;g++){
+ const members=order.filter(i=>grouping(sources[i])===g);
+ members.forEach((n,i)=>{
+ const y=9+g*5+(j+++.5)*207/sources.length, origin=12+((n*31)%sources.length)*212/sources.length;
+ const route='M0 '+origin+' C130 '+origin+' 190 '+y+' 420 '+y+'H536';
+ const on=it.s.includes(n),end=on?' C645 '+y+' 652 120 793 120':'H572';
+ draw+='<path d="'+route+end+'" fill="none" stroke="#a7b8b4" stroke-width="1.05" opacity=".66"/>';
+ if(on)hot+='<path d="'+route+end+'" fill="none" stroke="#086960" stroke-width="2.7"/><path class="thread" d="'+route+end+'" fill="none" stroke="#8ac2ac" stroke-width="3" stroke-dasharray="30 880"/>';
+ });
+ }
+ $('#flow').innerHTML=draw+hot+'<rect width="800" height="240" fill="url(#mist)"/><circle cx="790" cy="120" r="6" fill="#076961"/>';
+ $('#example').innerHTML='<a href="#item-'+it.id+'">来源示例 · '+it.s.length+' 篇</a><strong><a href="#item-'+it.id+'">'+esc(it.h)+'</a></strong>'+link(src)+'<div class="switch"><button data-shift="-1" aria-label="上一个示例">'+icon('back')+'</button>'+(sample+1)+' / '+examples.length+'<button data-shift="1" aria-label="下一个示例">'+icon('next')+'</button></div>';
+ $('#example').onclick=e=>{let b=e.target.closest('button');if(b){sample=(sample+Number(b.dataset.shift)+examples.length)%examples.length;diagram();$('#example [data-shift="'+b.dataset.shift+'"]').focus({preventScroll:true})}};
+}
+function metrics(){
+ $('#metrics').innerHTML=groups.map((g,n)=>'<button data-group="'+n+'" aria-pressed="'+(group===n)+'"><span><em>0'+(n+1)+'</em>'+g+'</span><strong>'+sources.filter(s=>grouping(s)===n).length+'</strong> 篇</button>').join('');
+}
+function article(it){
+ const type=routes[topics.indexOf(it.c)],active=saved.has(it.id),last=it.p.at(-1);
+ const progress=last&&(mode==='material'||it.p.length>1||one)?'<details '+(one?'open':'')+'><summary>物资进度 · '+esc(last[1])+icon('down')+'</summary><ol class="steps">'+it.p.map(([i,label,detail])=>'<li><b>'+esc(label)+'</b>'+esc(detail)+link(sources[i],'原文')+'</li>').join('')+'</ol></details>':'';
+ return '<article id="n-'+it.id+'"><div class="kind"><a href="#'+type+'" class="tag '+type+'">'+icon(type)+it.c+'</a>'+(last?'<small>'+esc(last[1])+'</small>':'')+'</div><div><h3><a href="#item-'+it.id+'">'+esc(it.h)+'</a></h3><p>'+esc(it.b)+'</p>'+progress+'<div class="links">'+it.s.map(i=>link(sources[i])).join('')+'</div></div><button class="book" aria-label="收藏 '+esc(it.h)+'" aria-pressed="'+active+'" data-star="'+it.id+'" title="'+(active?'取消收藏':'收藏')+'">'+icon('saved')+'</button></article>'
+}
+function sourceRow(s){
+ const n=sources.indexOf(s);
+ return '<div class="ref"><span>'+groups[grouping(s)]+'</span><div><span>'+esc(s.o)+'</span><h3>'+link(s,s.t)+'</h3></div><a class="jump" href="#from-'+s.key+'">'+backrefs[n].length+' 条动态 '+icon('right')+'</a></div>'
+}
+function stageName(it){
+ const text=it.p.at(-1)?.[1]||'';
+ if(/发放/.test(text))return '发放中';
+ if(/抵达|移交/.test(text))return '抵达或移交';
+ if(/发出/.test(text))return '已发出';
+ if(/筹备|调拨/.test(text))return '筹备或调拨';
+ return '捐赠披露'
+}
+function render(){
+ const src=mode==='sources';
+ let pool=src?[...sources].sort((a,b)=>b.d.localeCompare(a.d)):ref!==null?backrefs[ref]:one?[one]:items.filter(it=>matches(it,mode));
+ if(src&&group!==-1)pool=pool.filter(s=>grouping(s)===group);
+ if(mode==='material'&&stage)pool=pool.filter(it=>stageName(it)===stage);
+ let terms=term.trim().toLowerCase().split(/\s+/);
+ filtered=pool.filter(a=>{
+ if(day&&day!==a.d)return false;
+ const index=src?a.o+a.t+groups[grouping(a)]:a.h+a.b+a.c+a.p.flat().join('')+a.s.map(n=>sources[n].o).join('');
+ return terms.every(t=>index.toLowerCase().replaceAll(',','').replaceAll(' ','').includes(t.replaceAll(',','')))
+ });
+ $('#heading').innerHTML=(src?'来源目录':ref!==null?'相关动态':one?'动态详情':names[mode])+' <span>'+filtered.length+(src?' 篇':' 条')+'</span>';
+ $('#filters').innerHTML=one?'<a href="#all" class="jump">全部动态 '+icon('right')+'</a>':'<label class="pill">'+icon('date')+(day?short(day):'全部日期')+icon('down')+'<select id="date" aria-label="按来源发布日期筛选"><option value="">全部日期</option>'+days.map(v=>'<option value="'+v+'" '+(day===v?'selected':'')+'>'+full(v)+'</option>').join('')+'</select></label>'+(src||!filtered.length?'':'<button class="pill" data-export="1" title="下载当前结果">'+icon('download')+'导出</button>');
+ if(src){metrics();$('#sub').innerHTML='<div class="tabs">'+['全部',...groups].map((s,i)=>'<button data-group="'+(i-1)+'" aria-pressed="'+(group===i-1)+'">'+s+'</button>').join('')+'</div><p class="note">每篇按一个原文链接计数。青色线条标出示例动态引用的资料。微信文章可能需要在微信中打开。</p>'}
+ else if(ref!==null)$('#sub').innerHTML='<div class="note">'+link(sources[ref],sources[ref].o+' · '+sources[ref].t)+'　<a class="jump" href="#sources">返回来源目录</a></div>';
+ else if(mode==='material')$('#sub').innerHTML='<div class="tabs">'+['','筹备或调拨','已发出','抵达或移交','发放中','捐赠披露'].map(t=>'<button data-stage="'+t+'" aria-pressed="'+(stage===t)+'">'+(t||'全部进度')+'</button>').join('')+'</div><p class="note">按标题所述物资的公开进度展示。'+(stage==='捐赠披露'?'此处列出公布捐赠内容、未注明交运阶段的消息。':'')+' <a class="jump" href="#needs">查看需求公告 →</a></p>';
+ else {
+ let tip=({needs:'以下为发布时的需求记录。捐赠前请通过原公告向接收机构确认当前需求。',money:'各机构统计范围及截止时间不同，部分捐款也计入汇总。',saved:'收藏保存在当前浏览器。',all:'按所引资料的最新发布日期排列。金额、物资总数与明细可能重叠。'})[mode];
+ $('#sub').innerHTML=tip?'<div class="note">'+tip+(mode==='needs'?' <a class="jump" href="#material">查看物资进展 →</a>':'')+'</div>':'';
+ }
+ let html='',prior='';
+ for(const a of filtered.slice(0,limit)){
+ if(a.d!==prior){html+='<h3 class="day">'+full(a.d)+'<small>'+(src?'发布':'公开报道')+'</small></h3>';prior=a.d}
+ html+=src?sourceRow(a):article(a)
+ }
+ $('#items').innerHTML=html;
+ $('#empty').hidden=!!filtered.length;
+ $('#empty p').textContent=mode==='saved'&&!saved.size?'还没有收藏。点击消息右侧的书签即可保存。':'没有找到符合条件的内容。';
+ $('#more').innerHTML=filtered.length>limit?'<button class="pill" id="load">加载更多 '+icon('down')+'</button>已显示 '+limit+' / '+filtered.length:mode==='focus'||one?'<a class="pill primary" href="#all">浏览全部 '+items.length+' 条动态 '+icon('right')+'</a>':'';
+}
+function route(){
+ $('#notice').hidden=true;
+ let key=location.hash.slice(1);
+ one=key.startsWith('item-')?items.find(it=>it.id===key.slice(5)):null;
+ ref=key.startsWith('from-')?sources.findIndex(s=>s.key===key.slice(5)):null;if(ref===-1)ref=null;
+ mode=Object.hasOwn(names,key)?key:one||ref!==null?'all':'focus';
+ term=day=stage='';limit=18;group=-1;$('#q').value='';
+ $('#hero').hidden=mode==='sources';$('#shead').hidden=mode!=='sources';
+ $('#q').placeholder=mode==='sources'?'搜索来源、文章标题…':'搜索机构、地点、物资…';
+ $('#overview').hidden=mode!=='focus';
+ $('#intro').textContent=overview.lead;
+ const anchor=(i,inside,cl)=>'<a class="'+cl+'" title="'+esc(sources[i].o+' · '+sources[i].t)+'" href="'+esc(sources[i].u)+'" target="_blank" rel="noopener noreferrer">'+inside+'</a>';
+ $('#overview').innerHTML=overview.totals.map(([title,num,t,i])=>anchor(i,esc(title)+'<strong>'+esc(num)+'<span>人</span></strong><small>'+esc(t)+icon('link')+'</small>','stat')).join('')+'<div class="state">'+overview.regions.map(([place,stat,t,i])=>anchor(i,'<b>'+esc(place)+'</b><span>'+esc(stat)+'</span><small>'+esc(t)+icon('link')+'</small>','')).join('')+'</div>';
+ $('#stamp').innerHTML='<span class="dot"></span>收录至 '+full(days[0])+'<span>·</span>'+link(sources[overview.refs[0]],'震情通报');
+ if(mode==='sources')diagram();
+ nav();render();window.scrollTo(0,0);
+ document.title=(one?one.h:names[mode])+' · 会宁地震救援动态';
+}
+function notify(text){
+ clearTimeout(timer);$('#notice').textContent=text;$('#notice').hidden=false;
+ timer=setTimeout(()=>$('#notice').hidden=true,1900)
+}
+function exportRows(){
+ const rows=[['来源最新发布日期','主题','标题','摘要','物资进度','公开来源','原文链接'],...filtered.map(a=>[a.d,a.c,a.h,a.b,a.p.map(t=>t[1]+' '+t[2]).join(' / '),a.s.map(i=>sources[i].o).join(' / '),a.s.map(i=>sources[i].u).join('\n')])];
+ const v=rows.map(row=>row.map(field=>'"'+(/^[=+@-]/.test(field)?"'":'')+field.replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const dl=document.createElement('a');dl.download='会宁地震救援动态-'+filtered.length+'条.csv';dl.href=URL.createObjectURL(new Blob(['\uFEFF',v],{type:'text/csv;charset=utf-8'}));dl.click();setTimeout(()=>URL.revokeObjectURL(dl.href),5000);
+}
+document.addEventListener('change',e=>{if(e.target.id==='date'){day=e.target.value;limit=18;render();$('#date').focus({preventScroll:true})}});
+$('#q').addEventListener('input',e=>{
+ term=e.target.value;
+ if(one||mode==='focus'||ref!==null){one=null;ref=null;mode='all';history.replaceState(null,'','#all');$('#overview').hidden=true;nav()}
+ limit=18;render()
+});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&document.activeElement!==$('#q')){e.preventDefault();$('#q').focus()}});
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a');
+ if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route();return}
+ const b=e.target.closest('button');
+ if(!b)return;
+ const d=b.dataset;
+ if(b.id==='up'){window.scrollTo(0,0);return}
+ if(b.id==='load'){const n=limit;limit+=24;render();let el=$$('#items .ref, #items article')[n];if(el)el.querySelector('a').focus({preventScroll:true});return}
+ if(d.export){exportRows();return}
+ if(d.star){
+ const on=!saved.has(d.star);if(on)saved.add(d.star);else saved.delete(d.star);
+ try{localStorage.setItem(dbKey,JSON.stringify([...saved]));notify(on?'已收藏':'已取消收藏')}catch{notify('当前环境仅支持本次浏览时收藏')}
+ nav();if(mode==='saved'){render()}else{b.setAttribute('aria-pressed',String(on));b.title=on?'取消收藏':'收藏'}return
+ }
+ if(d.group!==undefined||d.stage!==undefined){
+ const parent=b.closest('.metrics')?'#metrics':'#sub';let sel;
+ if(d.group!==undefined){group=Number(d.group);sel='[data-group="'+group+'"]'}
+ else{stage=d.stage;sel='[data-stage="'+stage+'"]'}
+ limit=18;render();$(parent+' '+sel)?.focus({preventScroll:true});
+ if(parent==='#metrics')$('#heading').scrollIntoView({block:'center'});
+ }
+});
+window.addEventListener('hashchange',route);
+route();
+</script>
+</body></html>
