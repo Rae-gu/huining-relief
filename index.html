@@ -166,6 +166,8 @@ article h3{font-size:18px;line-height:1.52;text-wrap:balance}article p{font-size
 @media(max-width:710px){#overview{grid-template-columns:1fr 1fr;row-gap:12px;padding:16px 0 10px}.stat:nth-child(2){border-right:0}.state{grid-column:1/-1;padding:0}.state>a{grid-template-columns:4.7em 1fr auto;gap:2px}.state small{grid-column:3;font-size:11px}.stat strong{font-size:30px}.stat small{font-size:11px}#hero h1{font-size:clamp(23px,6.6vw,35px);margin:13px 0}#hero{padding:22px 0 18px}#intro{max-width:100%;font-size:14px;line-height:1.84}#stamp{max-width:60%;gap:5px 7px;line-height:1.6;margin-top:12px;font-size:11px}.landscape{width:50%;height:72px}.kicker{letter-spacing:.09em}}
 @media(max-width:390px){.state{font-size:12px}.state small{font-size:10px}.state>a{grid-template-columns:4.4em 1fr auto}.stat{font-size:12px}#hero h1{font-size:6.5vw}.stat small{font-size:10.5px}}
 @media(max-width:359px){.state>a{grid-template-columns:5em 1fr}.state small{grid-column:2}}
+@media(min-width:711px){#intro{max-width:53%}.landscape{mask-image:linear-gradient(90deg,transparent 9%,#000 43%)}}
+@media(max-width:710px){#stamp .external{flex-basis:100%}.landscape{width:49%}}
 </style>
 </head>
 <body>
@@ -210,7 +212,6 @@ sources:'M3 6l9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4',
 saved:'M5 4q0-2 2-2h10q2 0 2 2v18l-7-5-7 5z',search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0m-2 6 6 6',
 date:'M4 5h16a1 1 0 0 1 1 1v14H3V6a1 1 0 0 1 1-1M7 3v4m10-4v4M3 10h18',
 down:'M6 9l6 6 6-6',next:'M9 6l6 6-6 6',back:'m15 6-6 6 6 6',link:'M6 18 18 6H8m10 0v10',right:'M3 12h18m-7-7 7 7-7 7',
-download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',doc:'M5 2h10l5 5v15H5zM14 2v6h6M9 13h7m-7 4h7',
 code:'m7 7-5 5 5 5m10-10 5 5-5 5m-3-14-4 18'
 };
 const icon=k=>'<svg aria-hidden="true" class="i" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
@@ -333,7 +334,7 @@ function render(){
  return terms.every(t=>index.toLowerCase().replaceAll(',','').replaceAll(' ','').includes(t.replaceAll(',','')))
  });
  $('#heading').innerHTML=(src?'来源目录':ref!==null?'相关动态':one?'动态详情':names[mode])+' <span>'+filtered.length+(src?' 篇':' 条')+'</span>';
- $('#filters').innerHTML=one?'<a href="#all" class="jump">全部动态 '+icon('right')+'</a>':'<label class="pill">'+icon('date')+(day?short(day):'全部日期')+icon('down')+'<select id="date" aria-label="按来源发布日期筛选"><option value="">全部日期</option>'+days.map(v=>'<option value="'+v+'" '+(day===v?'selected':'')+'>'+full(v)+'</option>').join('')+'</select></label>'+(src||!filtered.length?'':'<button class="pill" data-export="1" title="下载当前结果">'+icon('download')+'导出</button>');
+ $('#filters').innerHTML=one?'<a href="#all" class="jump">全部动态 '+icon('right')+'</a>':'<label class="pill">'+icon('date')+(day?short(day):'全部日期')+icon('down')+'<select id="date" aria-label="按来源发布日期筛选"><option value="">全部日期</option>'+days.map(v=>'<option value="'+v+'" '+(day===v?'selected':'')+'>'+full(v)+'</option>').join('')+'</select></label>';
  if(src){metrics();$('#sub').innerHTML='<div class="tabs">'+['全部',...groups].map((s,i)=>'<button data-group="'+(i-1)+'" aria-pressed="'+(group===i-1)+'">'+s+'</button>').join('')+'</div><p class="note">每篇按一个原文链接计数。青色线条标出示例动态引用的资料。微信文章可能需要在微信中打开。</p>'}
  else if(ref!==null)$('#sub').innerHTML='<div class="note">'+link(sources[ref],sources[ref].o+' · '+sources[ref].t)+'　<a class="jump" href="#sources">返回来源目录</a></div>';
  else if(mode==='material')$('#sub').innerHTML='<div class="tabs">'+['','筹备或调拨','已发出','抵达或移交','发放中','捐赠披露'].map(t=>'<button data-stage="'+t+'" aria-pressed="'+(stage===t)+'">'+(t||'全部进度')+'</button>').join('')+'</div><p class="note">按标题所述物资的公开进度展示。'+(stage==='捐赠披露'?'此处列出公布捐赠内容、未注明交运阶段的消息。':'')+' <a class="jump" href="#needs">查看需求公告 →</a></p>';
@@ -364,7 +365,7 @@ function route(){
  $('#intro').textContent=overview.lead;
  const anchor=(i,inside,cl)=>'<a class="'+cl+'" title="'+esc(sources[i].o+' · '+sources[i].t)+'" href="'+esc(sources[i].u)+'" target="_blank" rel="noopener noreferrer">'+inside+'</a>';
  $('#overview').innerHTML=overview.totals.map(([title,num,t,i])=>anchor(i,esc(title)+'<strong>'+esc(num)+'<span>人</span></strong><small>'+esc(t)+icon('link')+'</small>','stat')).join('')+'<div class="state">'+overview.regions.map(([place,stat,t,i])=>anchor(i,'<b>'+esc(place)+'</b><span>'+esc(stat)+'</span><small>'+esc(t)+icon('link')+'</small>','')).join('')+'</div>';
- $('#stamp').innerHTML='<span class="dot"></span>收录至 '+full(days[0])+'<span>·</span>'+link(sources[overview.refs[0]],'震情通报');
+ $('#stamp').innerHTML='<span class="dot"></span>收录至 '+full(days[0])+link(sources[overview.refs[0]],'震情通报');
  if(mode==='sources')diagram();
  nav();render();window.scrollTo(0,0);
  document.title=(one?one.h:names[mode])+' · 会宁地震救援动态';
@@ -372,11 +373,6 @@ function route(){
 function notify(text){
  clearTimeout(timer);$('#notice').textContent=text;$('#notice').hidden=false;
  timer=setTimeout(()=>$('#notice').hidden=true,1900)
-}
-function exportRows(){
- const rows=[['来源最新发布日期','主题','标题','摘要','物资进度','公开来源','原文链接'],...filtered.map(a=>[a.d,a.c,a.h,a.b,a.p.map(t=>t[1]+' '+t[2]).join(' / '),a.s.map(i=>sources[i].o).join(' / '),a.s.map(i=>sources[i].u).join('\n')])];
- const v=rows.map(row=>row.map(field=>'"'+(/^[=+@-]/.test(field)?"'":'')+field.replaceAll('"','""')+'"').join(',')).join('\r\n');
- const dl=document.createElement('a');dl.download='会宁地震救援动态-'+filtered.length+'条.csv';dl.href=URL.createObjectURL(new Blob(['\uFEFF',v],{type:'text/csv;charset=utf-8'}));dl.click();setTimeout(()=>URL.revokeObjectURL(dl.href),5000);
 }
 document.addEventListener('change',e=>{if(e.target.id==='date'){day=e.target.value;limit=18;render();$('#date').focus({preventScroll:true})}});
 $('#q').addEventListener('input',e=>{
@@ -393,7 +389,7 @@ document.addEventListener('click',e=>{
  const d=b.dataset;
  if(b.id==='up'){window.scrollTo(0,0);return}
  if(b.id==='load'){const n=limit;limit+=24;render();let el=$$('#items .ref, #items article')[n];if(el)el.querySelector('a').focus({preventScroll:true});return}
- if(d.export){exportRows();return}
+
  if(d.star){
  const on=!saved.has(d.star);if(on)saved.add(d.star);else saved.delete(d.star);
  try{localStorage.setItem(dbKey,JSON.stringify([...saved]));notify(on?'已收藏':'已取消收藏')}catch{notify('当前环境仅支持本次浏览时收藏')}
