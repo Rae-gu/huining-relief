@@ -1,24 +1,24 @@
 # 会宁震援 · 会宁 5.8 级地震救援动态
 
-**[打开救援动态](https://rae-gu.github.io/huining-relief/)**　·　[需求与物资](https://rae-gu.github.io/huining-relief/#needs)　·　[物资进展](https://rae-gu.github.io/huining-relief/#material)　·　[捐款与捐物](https://rae-gu.github.io/huining-relief/#money)　·　[机构流向](https://rae-gu.github.io/huining-relief/#paths)　·　[数据来源](https://rae-gu.github.io/huining-relief/#sources)
+**[打开救援动态](https://rae-gu.github.io/huining-relief/)**　·　[需求与物资](https://rae-gu.github.io/huining-relief/#needs)　·　[物资进展](https://rae-gu.github.io/huining-relief/#material)　·　[捐款与捐物](https://rae-gu.github.io/huining-relief/#money)　·　[地区流向](https://rae-gu.github.io/huining-relief/#regions)　·　[机构流向](https://rae-gu.github.io/huining-relief/#paths)　·　[数据来源](https://rae-gu.github.io/huining-relief/#sources)
 
 2026 年 12 月 14 日 5 时 13 分，甘肃省白银市会宁县发生 5.8 级地震。本项目整理甘肃会宁、宁夏西吉等地的救援、安置与社会支援信息。[应急管理部通报](https://www.mem.gov.cn/xw/yjyw/202612/t20261214_742516.shtml)
 
+**物资接收公告**　会宁县地震应急指挥部 12 月 16 日公告暂缓接收捐赠物资。已对接且在途的物资仍按规定接收，后续捐赠请先与指挥部联系确认。[公告原文](https://gansu.gansudaily.com.cn/system/2026/12/16/031473837.shtml)
+
 ## 怎样查一条消息
 
-- 想知道一批物资到了哪里，可以搜索机构、地点或物品名称，查看报道中的发运、抵达、移交或发放进度。每条动态附有原文链接。
-- 想了解一笔钱的去向，可以分别查看捐赠、募集和拨付。机构汇总可能包含已列出的单笔捐款，物资折价与现金分开记录。
-- 想核对出处，可以在来源目录打开公告或报道，也可以从一篇原文回看相关动态。收藏只保存在当前浏览器。
-
-需求公告反映发布当时的情况。同类物资出现在相关地区的报道中，不能证明某项需求已经满足。请通过原发布机构确认最新需求及接收安排。
+- 在[需求与物资](https://rae-gu.github.io/huining-relief/#needs)中选品类和公告，核对具体品名、受援地区及支援进度。公告反映发布时的需求。同类物资出现在当地，不能证明某项需求已经满足。
+- [捐款与捐物](https://rae-gu.github.io/huining-relief/#money)默认展示一手披露，媒体报道、行业汇编等另列在“其他资料”。募集、捐赠和拨付可能涉及同一笔钱。物资折价与现金分列，港元保留原币，整批物资不拆算数量。
+- 在[数据来源](https://rae-gu.github.io/huining-relief/#sources)中点标题打开原文，点动态条数查看引用该资料的消息。无法核对原题时标为内容摘要。订正过的记录可查看更正原因和依据。
 
 ## 怎样读图
 
-[首页](https://rae-gu.github.io/huining-relief/)可以切换机构和地区。机构图显示一笔款物涉及的支援方、接收或协作方和公开去向。实线表示已披露的行动，虚线表示计划或用途。选择一笔款物可查看该笔的原文。只披露接收机构时，流向在这里结束。
+[机构流向](https://rae-gu.github.io/huining-relief/#paths)在一页内按接收或协作机构分组，点索引可直接定位。金额、物品和数量标在对应连线上。实线表示已披露的行动，虚线表示计划或用途，线宽与金额和数量无关。点选一笔款物可查看进度和出处，也可以切换到[逐笔列表](https://rae-gu.github.io/huining-relief/#paths-list)。
 
-地区图把同一起点和受援地区之间的同类记录合并画线。物资按发运地或调拨地标注，捐款按机构名称或报道注明的地区归类。两张图可能收录同一笔款物，图中的条数不能相加。
+例如，[阳光电源公益基金会捐赠的 100 万元](https://rae-gu.github.io/huining-relief/#paths-cash-1)由中国社会福利基金会接收，拟用于会宁县灾后重建。基金会[一号公告](https://www.cswef.org/index.php/cswef/news/detail/id/1783.html)另列了两笔拨付，没有说明各笔拨付与单笔捐款的对应关系。图中单独列出这两笔拨付。只有当事方披露的关系才进入机构图，去向只画到原文可确认的一步。
 
-[需求与物资](https://rae-gu.github.io/huining-relief/#needs)先按品类和受援地区查找支援，再点选公告查看具体品名。多种物资只有整批数量时，保留整批口径。供电抢修设备列作服务保障，不计入捐物明细。
+[地区流向](https://rae-gu.github.io/huining-relief/#regions)可分别查看一手披露与报道汇编。物资按发运或调拨地标注，捐款按机构名称所列地区归类。点位取地区代表点，同类、同起讫地合并画线。连线不能证明运输路线或签收，地区与机构两张图的记录可能重叠。地形来自 [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)（GMTED2010、ETOPO1），水系和海岸线来自 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)。
 
 ## 收录和更新
 
@@ -27,6 +27,12 @@
 采集和整理在本地进行，计划每 4 小时检查一次。核对来源、合并重复消息后，有新增或订正才更新页面。设备离线、网站访问受限和信息发布延迟都可能影响收录。这里仅覆盖已找到的公开资料。
 
 本仓库托管静态页面和项目说明。本站为独立信息整理项目，不接受捐款、物资或个人求助，不承担救援调度。紧急情况请以当地官方发布为准。
+
+## 访问统计与隐私
+
+线上页面接入百度统计，仅在统计后台查看访问数据。可在“数据来源”中的“访问统计与隐私”停用本浏览器的统计。设备的隐私设置或内容拦截工具可能使部分访问无法计入。[百度隐私政策](https://privacy.baidu.com/policy/)
+
+收藏保存在当前浏览器。离线版不加载统计脚本。
 
 ## 补充或更正
 
