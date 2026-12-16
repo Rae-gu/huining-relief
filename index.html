@@ -7,6 +7,33 @@
 <meta name="theme-color" content="#faf7ef"><meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://hm.baidu.com/hm.js; style-src 'unsafe-inline'; img-src data: https://hm.baidu.com/hm.gif; connect-src https://hm.baidu.com/hm.gif; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cpath fill='%23234f9b' d='M1 36 16 9l6 10 4-6 17 23H32L22 26l-6-7-8 17Z'/%3E%3Ccircle cx='33' cy='8' r='5' fill='%23dc7048'/%3E%3C/svg%3E">
+<script>
+(function () {
+  if (location.origin !== "https://rae-gu.github.io" || !/^\/huining-relief\/(?:index\.html)?$/.test(location.pathname)) return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
+  try { if (localStorage.getItem("huining:analytics") === "off") return; } catch {}
+  window._hmt = window._hmt || [];
+  window._hmt.push(["_setAutoPageview", false]);
+  var lastView;
+  window.trackReliefView = function (view) {
+    if (view === lastView) return;
+    lastView = view;
+    var path = "/huining-relief/" + (view === "focus" ? "" : "?view=" + encodeURIComponent(view));
+    try { window._hmt.push(["_trackPageview", path]); } catch {}
+  };
+})();
+</script>
+<script>
+if (window.trackReliefView) {
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?c4d55c7aa09d349e2b1dd67568171847";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+}
+</script>
 <style>
 :root{--paper:#faf7ef;--white:#fff;--ink:#182b47;--mid:#40516a;--light:#5e6b7e;--blue:#234f9b;--faint:#e6edf9;--rule:#dadbdc;--rust:#a84a24;--rail:216px;--num:"Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
@@ -538,33 +565,36 @@ body[data-mode=needs] .note{font-size:12px;line-height:1.55;margin-top:8px}
 @media(max-width:360px){.hubLinks{column-gap:8px}.hubIndex{padding:10px}.flowControls .tabs:last-child button,.flowControls .tabs button{padding:4px 5px}}
 
 .hubLinks small{font-size:12px;color:#51698c;padding:1px 5px;background:#f0f3f8;border-radius:4px}
-#visits{font-size:13px;color:var(--light);margin:12px 0}
-#visits summary{cursor:pointer;width:fit-content}
-#visits p{margin:8px 0}#visits a,#visits button{color:var(--blue)}
+
+/* Separate the range from the actual page index. The same select works by touch and keyboard. */
+#pageTop{scroll-margin-top:12px}
+.pageQuick,.pages,.pageNumbers,.pageStep,.pagePick{display:flex;align-items:center;gap:5px}
+.pageQuick{border-bottom:1px solid var(--rule);padding:9px 0;margin-top:5px;font-size:13px;color:var(--light)}
+.pageQuick>span{margin-right:auto}
+#more:has(.pages){flex-direction:column;border-top:1px solid var(--rule);padding:21px 0}
+.pagePick,.pages button,.pageQuick button{justify-content:center;position:relative;min-width:36px;height:37px;border-radius:7px;border:1px solid transparent;color:var(--mid);font-weight:540}
+.pagePick,.pageStep{border-color:#cdd3dd!important;background:#fffefa}
+.pagePick{padding:0 10px;gap:4px;min-width:78px}
+.pagePick select{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.pagePick:focus-within{outline:2px solid var(--blue);outline-offset:2px}
+.pageStep .i,.pagePick .i{width:16px;height:16px}
+.pageStep span{padding-right:4px}
+.pageStep:last-child{flex-direction:row-reverse}.pageStep:last-child span{padding:0 0 0 4px}
+.pages .pageStep{padding:0 9px}
+.pageQuick .pageStep span,.pages .pagePick{display:none}
+.pageQuick .pageStep,.pageQuick .pagePick{min-width:32px;height:32px}
+.pageStep:disabled{color:#989eab;background:none;cursor:default;border-color:#e4e2dc!important}
+.pages button:not(:disabled):hover,.pageQuick button:not(:disabled):hover,.pagePick:hover{background:#eaf1ff;color:var(--blue)}
+.pageNumbers button[aria-current=page],.pageNumbers button[aria-current=page]:hover{background:var(--blue);color:#fff;font-weight:680;cursor:default}
+.pageNumbers{gap:3px;margin:0 5px}
+@media(max-width:640px){
+ .pages .pageNumbers{display:none}.pages .pagePick{display:flex;height:41px}.pages button{height:41px}
+ .pages{gap:8px}.pageQuick{font-size:12px;gap:4px}.pageQuick .pagePick{padding:0 6px}
+ .pageQuick .pageStep,.pageQuick .pagePick{height:36px;min-width:36px}
+}
+@media(max-width:380px){.pages .pageStep{padding:0 4px}.pageQuick>span{font-size:11.5px}.pages{font-size:13px;gap:5px}}
 
 </style>
-<script>
-var _hmt = _hmt || [];
-(function () {
-  if (location.origin !== "https://rae-gu.github.io" || !/^\/huining-relief\/(?:index\.html)?$/.test(location.pathname)) return;
-  if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
-  try { if (localStorage.getItem("huining:analytics") === "off") return; } catch {}
-  // Send one explicit pageview per public view. No search terms or filter values.
-  _hmt.push(["_setAutoPageview", false]);
-  var lastView;
-  window.trackReliefView = function (view) {
-    if (view === lastView) return;
-    lastView = view;
-    var path = "/huining-relief/" + (view === "focus" ? "" : "?view=" + encodeURIComponent(view));
-    try { _hmt.push(["_trackPageview", path]); } catch {}
-  };
-  var hm = document.createElement("script");
-  hm.async = true;
-  hm.src = "https://hm.baidu.com/hm.js?c4d55c7aa09d349e2b1dd67568171847";
-  var s = document.getElementsByTagName("script")[0];
-  s.parentNode.insertBefore(hm, s);
-})();
-</script>
 </head>
 <body>
 <aside><a class="brand" href="#focus"></a><nav aria-label="栏目" id="desktop"></nav>
@@ -585,11 +615,9 @@ var _hmt = _hmt || [];
 <section id="map" aria-label="捐赠流向"></section>
 <section id="shead" hidden><div class="kicker">数据来源</div><h1>公开资料与<span>原文索引</span></h1><div class="lead" id="sintro"></div>
 <div class="metrics" id="metrics"></div>
-<details id="visits" hidden><summary>访问统计与隐私</summary>
-<p>本站通过百度统计了解页面浏览情况。服务可能使用 Cookie 和设备信息。搜索词和收藏内容不会作为页面名称上报。<a href="https://privacy.baidu.com/policy/" target="_blank" rel="noopener noreferrer">百度隐私政策 ↗</a></p>
-<button type="button" class="jump" id="toggleVisits"></button><span id="visitState" role="status"></span></details></section>
+</section>
 <section class="view" aria-labelledby="heading"><div class="tools"><h2 id="heading" aria-live="polite"></h2><div class="pairs" id="filters"></div></div>
-<div id="sub"></div><div id="items"></div>
+<div id="sub"></div><div id="pageTop"></div><div id="items"></div>
 <div id="empty" hidden><p></p><a href="#all" id="clear">查看全部动态 →</a></div>
 <div class="more" id="more"></div>
 </section>
@@ -638,7 +666,7 @@ const backrefs=sources.map((s,n)=>items.filter(it=>it.s.includes(n)));
 const dbKey='huining:stars:1';
 let saved=new Set();
 try{saved=new Set(JSON.parse(localStorage.getItem(dbKey)||'[]'))}catch{}
-let mode='focus',term='',day='',stage='',group=-1,limit=18,one=null,ref=null,filtered=[],timer;
+let mode='focus',term='',day='',stage='',group=-1,page=1,one=null,ref=null,filtered=[],timer;
 function mountain(){
  let svg='<defs><linearGradient id="edge"><stop stop-color="#faf7ef"/><stop offset=".37" stop-color="#faf7ef" stop-opacity="0"/></linearGradient><pattern id="sun" width="4" height="4" patternUnits="userSpaceOnUse"><path stroke="#f9d4ba" stroke-width="1" d="M0 0h4"/></pattern></defs>';
  svg+='<circle cx="416" cy="98" r="44" fill="#e38657"/><circle cx="416" cy="98" r="44" fill="url(#sun)"/>';
@@ -1126,7 +1154,39 @@ function sourceRow(s){
  const n=sources.indexOf(s);
  return '<div class="ref"><span>'+groups[grouping(s)]+'</span><div><span>'+esc(s.o)+(s.platformTitle?' · 平台标题':'')+'</span><h3>'+link(s,sourceTitle(s))+'</h3></div><a class="jump" href="#from-'+s.key+'">'+backrefs[n].length+' 条动态 '+icon('right')+'</a></div>'
 }
+const pageSize=18;
+const lastLists=new Map();
+function pager(total,src){
+ const count=Math.ceil(total/pageSize);
+ if(count<2)return;
+ const start=(page-1)*pageSize+1,stop=Math.min(page*pageSize,total);
+ const status='第 '+start+'–'+stop+' '+(src?'篇':'条')+'，共 '+total+' '+(src?'篇':'条');
+ const step=(n,name,key)=>'<button type="button" class="pageStep" aria-label="'+name+'" data-page="'+n+'" '+(n<1||n>count?'disabled':'')+'>'+icon(key)+'<span>'+name+'</span></button>';
+ const prev=step(page-1,'上一页','back'),next=step(page+1,'下一页','next');
+ let nums='';
+ for(let i=1;i<=count;i++){
+  if(count>9&&i>1&&i<count&&Math.abs(i-page)>2){
+   if(i===2&&page>4||i===count-1&&page<count-3)nums+='<span class="gap">…</span>';
+   continue
+  }
+  nums+='<button type="button" data-page="'+i+'" aria-label="第 '+i+' 页"'+(i===page?' aria-current="page"':'')+'>'+i+'</button>';
+ }
+ const options=Array.from({length:count},(_,i)=>'<option value="'+(i+1)+'"'+(i+1===page?' selected':'')+'>第 '+(i+1)+' 页</option>').join('');
+ const pick='<label class="pagePick">'+page+' / '+count+icon('down')+'<select aria-label="跳至页码">'+options+'</select></label>';
+ $('#pageTop').innerHTML='<div class="pageQuick" role="navigation" aria-label="列表上方翻页"><span role="status">'+status+'</span>'+prev+pick+next+'</div>';
+ $('#more').innerHTML='<div class="pages" role="navigation" aria-label="列表下方翻页">'+prev+'<div class="pageNumbers">'+nums+'</div>'+pick+next+'</div>';
+}
+function goPage(requested){
+ const next=Math.min(Math.max(1,requested),Math.ceil(filtered.length/pageSize));
+ if(next===page||next<1)return;
+ page=next;
+ render();
+ const top=$('#pageTop .pagePick select');
+ top?.focus({preventScroll:true});
+ $('#pageTop').scrollIntoView({block:'start',behavior:'instant'});
+}
 function render(){
+ $('#pageTop').replaceChildren();
  if(mode==='paths'){network(true);return}
  const src=mode==='sources';
  let pool=src?[...sources].sort((a,b)=>b.d.localeCompare(a.d)):ref!==null?backrefs[ref]:one?[one]:items.filter(it=>matches(it,mode));
@@ -1161,16 +1221,24 @@ function render(){
  $('#sub').innerHTML=tip?'<div class="note">'+tip+(mode==='needs'?' <a class="jump" href="#material">查看物资进展 →</a>':'')+'</div>':'';
  }
  let html='',prior='';
- for(const a of filtered.slice(0,limit)){
+ page=Math.min(page,Math.max(1,Math.ceil(filtered.length/pageSize)));
+ if(!one&&ref===null){
+  // Store view state in memory only so returning from a story keeps the page and filters.
+  lastLists.set(mode,{page,term,day,group,stage,kindFilter,scope,category,similar});
+ }
+ for(const a of filtered.slice((page-1)*pageSize,page*pageSize)){
  if(a.d!==prior){html+='<h3 class="day">'+full(a.d)+'<small>'+(src?'发布':'公开报道')+'</small></h3>';prior=a.d}
  html+=src?sourceRow(a):article(a)
  }
  $('#items').innerHTML=html;
  $('#empty').hidden=!!filtered.length;
  $('#empty p').textContent=mode==='needs'?'所选范围内暂无相关支援记录。':mode==='saved'&&!saved.size?'还没有收藏。点击消息右侧的书签即可保存。':'没有找到符合条件的内容。';
- $('#more').innerHTML=filtered.length>limit?'<button class="pill" id="load">加载更多 '+icon('down')+'</button>已显示 '+limit+' / '+filtered.length:mode==='focus'||one?'<a class="pill primary" href="#all">浏览全部 '+items.length+' 条动态 '+icon('right')+'</a>':'';
+ $('#more').replaceChildren();
+ pager(filtered.length,src);
+ if(mode==='focus'||one)$('#more').insertAdjacentHTML('beforeend','<a class="pill primary" href="#all">浏览全部 '+items.length+' 条动态 '+icon('right')+'</a>');
 }
 function route(){
+ const previous=one||ref!==null;
  wireObserver?.disconnect();
  $('#notice').hidden=true;$('#sub').onclick=$('#items').onclick=null;
  let key=location.hash.slice(1);
@@ -1187,7 +1255,10 @@ function route(){
  if(/^money-[0-5](-other)?$/.test(key)){moneyTab=ledgerTabs[Number(key[6])];secondary=key.endsWith('-other');key='money'}
  if(key.startsWith('needs-')){category=catNames.find(c=>encodeURIComponent(c)===key.slice(6))||'取暖';key='needs'}
  mode=Object.hasOwn(names,key)?key:one||ref!==null?'all':'focus';
- term=day=stage='';limit=18;group=-1;$('#q').value='';
+ term=day=stage='';page=1;group=-1;
+ const returning=previous&&!one&&ref===null&&lastLists.has(mode)&&['sources','all','material','help','stay','saved','needs','public','quake'].includes(mode);
+ if(returning)({page,term,day,group,stage,kindFilter,scope,category,similar}=lastLists.get(mode));
+ $('#q').value=term;
  document.body.dataset.mode=mode;
  $('#hero').hidden=mode!=='focus';$('#map').hidden=mode!=='focus';if(mode==='focus'){flowMode='全部';graphMode=key==='institutions'?'机构':'地区';selected=0;geoReports=false;network()}else $('#map').replaceChildren();$('#shead').hidden=mode!=='sources';
  $('#q').placeholder=mode==='paths'?'搜索支援方、接收机构、款物…':mode==='money'?'在当前分类中搜索捐赠方、物品或接收方':mode==='sources'?'搜索来源、文章标题…':'搜索机构、地点、物资…';
@@ -1200,6 +1271,7 @@ function route(){
  
  nav();render();
  if(['regions','institutions'].includes(key))$('#map').scrollIntoView({block:'start'});else window.scrollTo(0,0);
+ if(returning&&page>1)$('#pageTop').scrollIntoView({block:'start'});
  if(target>=0)locateFlow(target);
  if(pathKey&&target<0)$('#sub').insertAdjacentHTML('afterbegin','<p class="note">这笔关系暂缺一手披露。下方仅列出有原文可查的机构流向。</p>');
  document.title=(one?one.h:names[mode])+' · 会宁地震救援动态';
@@ -1209,11 +1281,11 @@ function notify(text){
  clearTimeout(timer);$('#notice').textContent=text;$('#notice').hidden=false;
  timer=setTimeout(()=>$('#notice').hidden=true,1900)
 }
-document.addEventListener('change',e=>{if(e.target.id==='date'){day=e.target.value;limit=18;render();$('#date').focus({preventScroll:true})}});
+document.addEventListener('change',e=>{if(e.target.matches('.pagePick select'))goPage(Number(e.target.value));if(e.target.id==='date'){day=e.target.value;page=1;render();$('#date').focus({preventScroll:true})}});
 $('#q').addEventListener('input',e=>{
  term=e.target.value;
  if(one||mode==='focus'||ref!==null){one=null;ref=null;mode='all';history.replaceState(null,'','#all');$('#overview').hidden=$('#hero').hidden=$('#map').hidden=true;document.body.dataset.mode=mode;renderBulletin();nav()}
- limit=18;render()
+ page=1;render()
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(mode==='focus'&&!$('#receiving').hidden&&!$('#receiving').classList.contains('folded'))foldBulletin(true);$('#mobile').classList.remove('menu');$('#moreNav').setAttribute('aria-expanded','false')}if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&document.activeElement!==$('#q')){e.preventDefault();$('#q').focus()}});
 document.addEventListener('click',e=>{
@@ -1224,16 +1296,15 @@ document.addEventListener('click',e=>{
  if(!b)return;
  const d=b.dataset;
  if(b.id==='moreNav'){b.setAttribute('aria-expanded',String($('#mobile').classList.toggle('menu')));return}
- if(d.similar!==undefined){similar=d.similar==='true';stage='';limit=18;render();return}
+ if(d.similar!==undefined){similar=d.similar==='true';stage='';page=1;render();return}
  if(d.category||d.scope!==undefined||d.kind!==undefined){
  if(d.category){similar=false;category=d.category;scope=stage=term='';$('#q').value='';history.replaceState(null,'','#needs-'+encodeURIComponent(category))}
  if(d.scope!==undefined){scope=d.scope;stage='';similar=false}
  if(d.kind!==undefined)kindFilter=d.kind;
- limit=18;render();return
+ page=1;render();return
  }
  
- if(b.id==='load'){const n=limit;limit+=24;render();let el=$$('#items .ref, #items article')[n];if(el)el.querySelector('a').focus({preventScroll:true});return}
-
+ if(d.page!==undefined){goPage(Number(d.page));return}
  if(d.star){
  const on=!saved.has(d.star);if(on)saved.add(d.star);else saved.delete(d.star);
  try{localStorage.setItem(dbKey,JSON.stringify([...saved]));notify(on?'已收藏':'已取消收藏')}catch{notify('当前环境仅支持本次浏览时收藏')}
@@ -1243,28 +1314,10 @@ document.addEventListener('click',e=>{
  const parent=b.closest('.metrics')?'#metrics':'#sub';let sel;
  if(d.group!==undefined){group=Number(d.group);sel='[data-group="'+group+'"]'}
  else{stage=d.stage;sel='[data-stage="'+stage+'"]'}
- limit=18;render();$(parent+' '+sel)?.focus({preventScroll:true});
+ page=1;render();$(parent+' '+sel)?.focus({preventScroll:true});
  if(parent==='#metrics')$('#heading').scrollIntoView({block:'center'});
  }
 });
-// The report URL is a safe, bookmarkable public view, never the visitor's raw URL.
-if(location.origin==='https://rae-gu.github.io'&&location.pathname.startsWith('/huining-relief/')){
- $('#visits').hidden=false;
- const privacy=navigator.globalPrivacyControl||navigator.doNotTrack==='1';
- $('#toggleVisits').hidden=!!privacy;
- if(privacy)$('#visitState').textContent='已按浏览器隐私设置停用访问统计。';
- else{
-  const enabled=typeof window.trackReliefView==='function';
-  $('#toggleVisits').textContent=enabled?'在此浏览器停用统计':'在此浏览器启用统计';
-  $('#toggleVisits').onclick=()=>{
-   try{
-    if(enabled)localStorage.setItem('huining:analytics','off');
-    else localStorage.removeItem('huining:analytics');
-    location.reload();
-   }catch{$('#visitState').textContent='浏览器未允许保存此设置。'}
-  };
- }
-}
 const initialView=new URLSearchParams(location.search).get('view');
 if(!location.hash&&initialView&&(Object.hasOwn(names,initialView)||items.some(it=>'item-'+it.id===initialView)||sources.some(src=>'from-'+src.key===initialView))){
  history.replaceState(null,'',location.pathname+'#'+initialView);
